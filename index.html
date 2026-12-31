@@ -285,6 +285,13 @@ html{scroll-padding-top:110px}
 #brendlar .soon{flex-direction:column;gap:8px}
 #brendlar .soon small{font-family:var(--sans);font-style:normal;font-size:12px;color:var(--gold)}
 @media (max-width:760px){#brendlar .soon{min-height:110px}}
+
+/* o'zgarish belgilarining jonli harakati */
+.ar{display:inline-block;font-style:normal}
+.up .ar{animation:arUp 2.4s ease-in-out infinite}
+.down .ar{animation:arDn 2.4s ease-in-out infinite}
+@keyframes arUp{0%,100%{transform:translateY(0);opacity:1}50%{transform:translateY(-3px);opacity:.35}}
+@keyframes arDn{0%,100%{transform:translateY(0);opacity:1}50%{transform:translateY(3px);opacity:.35}}
 </style>
 </head>
 <body>
@@ -358,7 +365,7 @@ var T=window.__T, lang=document.documentElement.lang;
 try{var yr=document.getElementById('yr');if(yr)yr.textContent=new Intl.DateTimeFormat('en',{timeZone:'Asia/Tashkent',year:'numeric'}).format(new Date());}catch(_){}
 function fmt(n,d){if(n==null||isNaN(n))return '—';var p=Number(n).toFixed(d==null?2:d).split('.');p[0]=p[0].replace(/\B(?=(\d{3})+(?!\d))/g,'\u00a0');return p.length>1&&d!==0?p[0]+','+p[1]:p[0];}
 function cls(v){return v>0?'up':v<0?'down':'flat';}
-function arrow(v){return v>0?'▲':v<0?'▼':'•';}
+function arrow(v){return '<i class="ar">'+(v>0?'▲':v<0?'▼':'•')+'</i>';}
 function yl(s){if(lang!=='uz'||!s)return s;return s.replace(/([sS])['ʻ‘`’]([hH])/g,'$1\u0001$2').replace(/O['ʻ‘`’]/g,'Ö').replace(/o['ʻ‘`’]/g,'ö').replace(/G['ʻ‘`’]/g,'Ğ').replace(/g['ʻ‘`’]/g,'ğ').replace(/SH|Sh/g,'Ş').replace(/sh/g,'ş').replace(/CH|Ch/g,'Ç').replace(/ch/g,'ç').replace(/\u0001/g,'');}
 function nm(c){return lang==='uz'?yl(c.uz):(c[lang]||c.uz);}
 (function(){var b=document.getElementById('burger'),m=document.getElementById('mnav');if(!b||!m)return;function set(o){b.setAttribute('aria-expanded',o?'true':'false');m.hidden=!o;}b.onclick=function(ev){ev.stopPropagation();set(m.hidden);};m.addEventListener('click',function(ev){if(ev.target.closest('a'))set(false);});document.addEventListener('click',function(ev){if(!m.hidden&&!m.contains(ev.target)&&ev.target!==b)set(false);});document.addEventListener('keydown',function(ev){if(ev.key==='Escape')set(false);});})();
