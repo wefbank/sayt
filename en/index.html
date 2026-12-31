@@ -72,7 +72,7 @@ h1{margin:0;font:500 clamp(30px,3.6vw,46px)/1.12 var(--serif);color:#F6F0E2;lett
 
 .livecard{background:rgba(15,44,35,.85);border:1px solid var(--line2);padding:22px 24px;position:relative}
 .livecard:before{content:"";position:absolute;left:-1px;top:-1px;width:40px;height:1px;background:var(--gold)}
-.lc-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--mut)}
+.lc-h>span{white-space:nowrap}.lc-h{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:space-between;align-items:center;margin-bottom:14px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--mut)}
 .dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--up);margin-right:8px;box-shadow:0 0 0 0 rgba(127,211,154,.6);animation:pulse 2s infinite}
 @keyframes pulse{70%{box-shadow:0 0 0 7px rgba(127,211,154,0)}100%{box-shadow:0 0 0 0 rgba(127,211,154,0)}}
 .lc-row{display:flex;justify-content:space-between;align-items:baseline;padding:9px 0;border-top:1px solid var(--line)}
@@ -228,7 +228,7 @@ tr:last-child td{border-bottom:0}
 <aside class="livecard">
 <div class="lc-h"><span><span class="dot"></span>Today · <span id="lc-date" class="num-f"></span></span><span>Central Bank rate</span></div>
 <div id="lc-body"><div class="lc-row"><span>Loading…</span></div></div>
-<div class="lc-f">Source: cbu.uz</div>
+<div class="lc-f">Source: cbu.uz<span id="lc-eff" class="num-f"></span></div>
 </aside>
 </div></section>
 
@@ -293,7 +293,7 @@ tr:last-child td{border-bottom:0}
 <span class="mail"><em>Get in touch</em><a href="mailto:info@wefb.uz">info@wefb.uz</a></span>
 <span class="copy">© 2026 WEFB · Tashkent</span>
 </div></footer>
-<script>window.__T={"cbu": "Central Bank rate", "gold": "Gold bars", "gold10": "Gold, 10 g", "stocks": "Stocks", "sum": "UZS", "nodata": "Data temporarily unavailable"};</script>
+<script>window.__T={"cbu": "Central Bank rate", "gold": "Gold bars", "gold10": "Gold, 10 g", "stocks": "Stocks", "sum": "UZS", "nodata": "Data temporarily unavailable", "eff": "effective {d}"};</script>
 <script>
 (function(){
 var T=window.__T, lang=document.documentElement.lang;
@@ -328,7 +328,8 @@ function render(D){
  var g10=gold.filter(function(g){return g.g===10;})[0];
  if(g10)lc+='<div class="lc-row"><span>'+T.gold10+'</span><span><b class="num-f">'+fmt(g10.sale,0)+'</b><small class="flat">'+T.sum+'</small></span></div>';
  el('lc-body').innerHTML=lc||'<p class="stocks-empty">'+T.nodata+'</p>';
- el('lc-date').textContent=D.currency?D.currency.date:'';
+ (function(){var p=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Tashkent',day:'2-digit',month:'2-digit',year:'numeric'}).formatToParts(new Date()),o={};p.forEach(function(x){o[x.type]=x.value;});el('lc-date').textContent=o.day+'.'+o.month+'.'+o.year;})();
+ el('lc-eff').textContent=D.currency&&D.currency.date?' · '+T.eff.replace('{d}',D.currency.date):'';
  // currency table
  var main=['USD','EUR','RUB','GBP','CNY','KZT','TRY','AED','JPY','CHF'];
  function rows(list){return list.map(function(c){return '<tr><td><span class="c">'+c.ccy+'</span> <span class="n">'+nm(c)+'</span></td><td class="num-f">'+(c.nominal>1?c.nominal+' = ':'')+fmt(c.rate)+'</td><td class="num-f '+cls(c.diff)+'">'+arrow(c.diff)+' '+fmt(Math.abs(c.diff))+'</td></tr>';}).join('');}
