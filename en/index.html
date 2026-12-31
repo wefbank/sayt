@@ -48,7 +48,7 @@ button,input,select{font:inherit;color:inherit}
 /* header */
 .hdr{position:sticky;top:0;z-index:20;background:rgba(11,35,28,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .hdr .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:20px}
-.logo img{height:22px;width:auto}
+.logo img{height:32px;width:auto}
 .nav{display:flex;align-items:center;gap:26px;font-size:11.5px;font-weight:400;letter-spacing:.12em;text-transform:uppercase}
 .nav a{color:var(--tx2);transition:color .2s}
 .nav a:hover{color:var(--gold)}
@@ -195,7 +195,7 @@ tr:last-child td{border-bottom:0}
 @media (max-width:640px){
  .wrap{padding:0 20px}
  .hdr .wrap{height:58px}
- .logo img{height:19px}
+ .logo img{height:27px}
  .hero .wrap{padding-top:52px;padding-bottom:56px}
  .eyebrow{font-size:10px;letter-spacing:.18em}
  .sec{padding:60px 0}
@@ -285,18 +285,19 @@ tr:last-child td{border-bottom:0}
 <section class="sec future" id="rahbariyat"><div class="wrap">
 <blockquote><span class="nw"><span class="bn">WEFB — “World Economy &amp; Finance Bank”</span>:</span><span class="rest">we plan to develop it as a bank based on the principles of Islamic finance.</span></blockquote>
 <p class="sign"><span class="person">Gulzodabonu J. Ibrokhimova</span><span class="role">Founder &amp; CEO</span></p>
-<small>WEFB does not currently carry out banking activities and does not hold a banking licence.</small>
+<small>WEFB does not currently operate as a bank.</small>
 </div></section>
 </main>
 <footer class="ftr" id="aloqa"><div class="wrap">
 <img src="/assets/wefb-logo.png" alt="WEFB" width="480" height="123">
 <span class="mail"><em>Get in touch</em><a href="mailto:info@wefb.uz">info@wefb.uz</a></span>
-<span class="copy">© 2026 WEFB · Tashkent</span>
+<span class="copy">© <span id="yr">2026</span> WEFB</span>
 </div></footer>
 <script>window.__T={"cbu": "Central Bank rate", "gold": "Gold bars", "gold10": "Gold, 10 g", "stocks": "Stocks", "sum": "UZS", "nodata": "Data temporarily unavailable", "eff": "effective {d}"};</script>
 <script>
 (function(){
 var T=window.__T, lang=document.documentElement.lang;
+try{var yr=document.getElementById('yr');if(yr)yr.textContent=new Intl.DateTimeFormat('en',{timeZone:'Asia/Tashkent',year:'numeric'}).format(new Date());}catch(_){}
 function fmt(n,d){if(n==null||isNaN(n))return '—';var p=Number(n).toFixed(d==null?2:d).split('.');p[0]=p[0].replace(/\B(?=(\d{3})+(?!\d))/g,'\u00a0');return p.length>1&&d!==0?p[0]+','+p[1]:p[0];}
 function cls(v){return v>0?'up':v<0?'down':'flat';}
 function arrow(v){return v>0?'▲':v<0?'▼':'•';}
