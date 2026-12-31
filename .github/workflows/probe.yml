@@ -1,0 +1,23 @@
+name: UZSE sinovi
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sinov:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/probe_uzse.py
+      - run: |
+          git add data/probe
+          git -c user.name=wefb-bot -c user.email=wefb-bot commit -m "UZSE sinovi natijasi" || exit 0
+          git pull --rebase -q || true
+          git push
