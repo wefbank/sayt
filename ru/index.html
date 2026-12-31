@@ -274,6 +274,24 @@ tr:last-child td{border-bottom:0}
 .st-ev b{color:var(--gold);font-weight:500}
 .stk th+th,.stk td+td{padding-left:12px}
 @media (max-width:640px){.stk td .n{display:block;font-size:12px;margin-top:2px;white-space:normal}.chips{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-bottom:4px}.chips::-webkit-scrollbar{display:none}.chips button{flex:0 0 auto}}
+
+/* brendlar */
+#brendlar .brands{grid-template-columns:1fr;gap:16px}
+#brendlar .brand{grid-template-columns:260px 1fr;min-height:0}
+#brendlar .brand .tile img{width:160px}
+#brendlar .brand .info{padding:30px 34px;gap:16px;justify-content:flex-start}
+#brendlar .brand .top{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px}
+#brendlar .brand .name{font-size:13px}
+#brendlar .brand .kind{font-size:12px;color:var(--gold);letter-spacing:.04em}
+#brendlar .brand .desc{font:400 clamp(17px,1.6vw,20px)/1.55 var(--serif);color:#F6F0E2;max-width:760px}
+#brendlar .brand .tags{display:flex;flex-wrap:wrap;gap:8px}
+#brendlar .brand .tags span{border:1px solid var(--line2);padding:6px 12px;font-size:12px;color:var(--tx2);background:var(--bg2)}
+#brendlar .brand .foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 20px;padding-top:14px;border-top:1px solid var(--line)}
+#brendlar .brand .prog{font-size:12.5px;color:var(--tx2);letter-spacing:.02em}
+#brendlar .brand .prog em{font-style:normal;color:var(--dim);margin-right:6px}
+#brendlar .soon{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px 20px;min-height:0;padding:20px 26px;text-align:left}
+#brendlar .soon small{font-family:var(--sans);font-style:normal;font-size:12.5px;color:var(--gold)}
+@media (max-width:760px){#brendlar .brand{grid-template-columns:1fr}#brendlar .brand .tile{padding:30px}#brendlar .brand .info{padding:22px 20px}}
 </style>
 </head>
 <body>
@@ -314,9 +332,14 @@ tr:last-child td{border-bottom:0}
 <div class="brands">
 <a class="brand reveal" href="https://thehisobchi.uz" target="_blank" rel="noopener">
 <span class="tile"><img src="/assets/thehisobchi-logo.png" alt="THE HISOBCHI" width="520" height="215"></span>
-<span class="info"><span><span class="name">THE HISOBCHI</span><p class="what">Бухгалтерские, налоговые и юридические услуги</p></span><span class="go">thehisobchi.uz <span>→</span></span></span>
+<span class="info">
+<span class="top"><span class="name">THE HISOBCHI</span><span class="kind">Бухгалтерские, налоговые и юридические услуги</span></span>
+<span class="desc">Ведём бухгалтерский и налоговый учёт компаний, а повседневную работу автоматизируем собственными программами. Платформой может пользоваться каждый, кто работает с документами, — в любой сфере.</span>
+<span class="tags"><span>Бухгалтерский учёт</span><span>Налоговая отчётность</span><span>Юридические услуги</span><span>Автоматизация делопроизводства</span></span>
+<span class="foot"><span class="prog"><em>Программы:</em> THTax · THOffice · THIjara</span><span class="go">thehisobchi.uz <span>→</span></span></span>
+</span>
 </a>
-<div class="soon reveal">Новые направления — скоро</div>
+<a class="soon reveal" href="#hamkorlik"><span>Новые направления — скоро</span><small>Открыты к партнёрству и новым проектам →</small></a>
 </div>
 </div></section>
 
