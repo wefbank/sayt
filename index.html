@@ -319,10 +319,6 @@ function render(D){
  if(cur.length){parts.push('<span class="ti"><span class="lbl">'+T.cbu+'</span></span>');
   ['USD','EUR','RUB','GBP','CNY','KZT','TRY','AED','JPY','CHF'].forEach(function(k){var c=by[k];if(!c)return;
    parts.push('<span class="ti"><b>'+(c.nominal>1?c.nominal+' ':'')+c.ccy+'</b><span class="num-f">'+fmt(c.rate)+'</span><span class="'+cls(c.diff)+' num-f">'+arrow(c.diff)+' '+fmt(Math.abs(c.diff))+'</span></span>');});}
- if(gold.length){parts.push('<span class="ti"><span class="lbl">'+T.gold+'</span></span>');
-  gold.forEach(function(g){parts.push('<span class="ti"><b>'+g.g+' g</b><span class="num-f">'+fmt(g.sale,0)+' '+T.sum+'</span></span>');});}
- if(st.length){parts.push('<span class="ti"><span class="lbl">'+T.stocks+' · UZSE</span></span>');
-  st.forEach(function(s){parts.push('<span class="ti"><b>'+s.t+'</b><span class="num-f">'+fmt(s.p,s.p%1?2:0)+'</span>'+(s.c!=null?'<span class="'+cls(s.c)+' num-f">'+arrow(s.c)+' '+fmt(Math.abs(s.c))+'%</span>':'')+'</span>');});}
  var track=el('tick-track');
  if(parts.length){var h=parts.join('');track.innerHTML=h+h;track.style.animationDuration=Math.max(40,parts.length*4)+'s';}else el('tick').style.display='none';
  // live card
