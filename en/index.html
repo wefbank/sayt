@@ -160,7 +160,12 @@ tr:last-child td{border-bottom:0}
 .role{margin:6px 0 0;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
 
 .future{text-align:center}
-.future blockquote{margin:14px auto 0;max-width:720px;font:400 clamp(19px,2vw,24px)/1.5 var(--serif);color:#F6F0E2}
+.nw{white-space:nowrap}
+.sign{display:flex;flex-direction:column;align-items:center;gap:6px;margin:26px 0 0}
+.sign:before{content:"";width:36px;height:1px;background:var(--gold);margin-bottom:10px}
+.sign .person{font-size:clamp(19px,1.8vw,22px)}
+.sign .role{margin:0}
+.future blockquote{margin:0 auto;max-width:720px;font:400 clamp(19px,2vw,24px)/1.5 var(--serif);color:#F6F0E2}
 .future small{display:block;margin:20px auto 0;font-size:11.5px;color:var(--dim)}
 
 .ftr{background:#081A15}
@@ -273,13 +278,9 @@ tr:last-child td{border-bottom:0}
 <a class="btn" href="mailto:info@wefb.uz?subject=Partnership proposal">Send a proposal →</a></div>
 </div></section>
 
-<section class="sec slim" id="rahbariyat"><div class="wrap">
-<div class="leader"><div><span class="kicker">Leadership</span><p class="person">Gulzodabonu Ibroximova</p><p class="role">Founder &amp; CEO</p></div></div>
-</div></section>
-
-<section class="sec alt future"><div class="wrap">
-<span class="kicker">The future</span>
-<blockquote>In the future, WEFB plans to operate as the “World Economy and Finance Bank”, based on the principles of Islamic finance.</blockquote>
+<section class="sec future" id="rahbariyat"><div class="wrap">
+<blockquote>WEFB plans to operate as the <span class="nw">“World Economy and Finance Bank”</span>, based on the principles of Islamic finance.</blockquote>
+<p class="sign"><span class="person">Gulzodabonu Ibroximova</span><span class="role">Founder &amp; CEO</span></p>
 <small>WEFB does not currently carry out banking activities and does not hold a banking licence.</small>
 </div></section>
 </main>
