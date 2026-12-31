@@ -160,6 +160,9 @@ def fetch_stocks(pages=None):
         except Exception:
             pass
     items, events, errors = reg.get("items", {}), reg.get("events", []), []
+    if not reg.get("events_v2"):  # birinchi ishga tushishdagi noto'g'ri "yangi" yozuvlarni tozalash
+        events = []
+        reg["events_v2"] = True
 
     # 1) rasmiy ro'yxat
     try:
@@ -167,9 +170,10 @@ def fetch_stocks(pages=None):
         if items and len(lst) < 0.6 * len(items):
             errors.append(f"ro'yxat shubhali: {len(lst)} ta (avval {len(items)}) — o'zgartirilmadi")
         elif lst:
+            first_run = not items  # birinchi ishga tushishda hammasini "yangi" demaymiz
             for t, v in lst.items():
                 if t not in items:
-                    if items:  # birinchi ishga tushishda hammasini "yangi" demaymiz
+                    if not first_run:
                         events.append({"d": stamp, "e": "new", "t": t, "n": v["n"]})
                     items[t] = {}
                 items[t].update(v)
