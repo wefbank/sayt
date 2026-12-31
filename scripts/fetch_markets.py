@@ -4,6 +4,7 @@
 Manbalar (faqat rasmiy):
   - O'zbekiston Respublikasi Markaziy banki: https://cbu.uz
   - "Toshkent" Respublika fond birjasi: https://uzse.uz
+  - Tijorat banklarining o'z rasmiy saytlari (naqd valyuta kurslari)
 
 Natija: data/markets.json. Biror manba ishlamasa, o'sha bo'lim uchun
 oldingi muvaffaqiyatli ma'lumot saqlanib qoladi.
@@ -150,9 +151,23 @@ def main():
                 out[key] = val
         except Exception as e:  # oldingi ma'lumot saqlanadi
             errors[key] = f"{type(e).__name__}: {e}"[:300]
-    strip = lambda d: {k: v for k, v in d.items() if k not in ("updated", "errors")}
-    if strip(out) != strip(old) or errors != old.get("errors") or "updated" not in old:
-        out["updated"] = datetime.now(TZ).strftime("%d.%m.%Y %H:%M")
+    # banklar kurslari (Markaziy bank kursi bilan tekshiriladi)
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        from fetch_banks import fetch_banks
+        cb = {c["ccy"]: c["rate"] / c["nominal"] for c in out.get("currency", {}).get("items", [])}
+        bk = fetch_banks(cb)
+        if bk["items"]:
+            out["banks"] = {k: v for k, v in bk.items() if k != "errors"}
+        if bk["errors"]:
+            errors["banks"] = bk["errors"]
+    except Exception as e:
+        errors["banks"] = f"{type(e).__name__}: {e}"[:300]
+    now = datetime.now(TZ).strftime("%d.%m.%Y %H:%M")
+    strip = lambda d: {k: v for k, v in d.items() if k not in ("updated", "changed", "errors")}
+    if strip(out) != strip(old) or "changed" not in old:
+        out["changed"] = now
+    out["updated"] = now  # oxirgi muvaffaqiyatli tekshiruv vaqti (sayt "jonli" ekanini ko'rsatadi)
     out["errors"] = errors
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:
