@@ -364,7 +364,7 @@ function render(D){
  var track=el('tick-track');
  if(parts.length){var h=parts.join('');track.innerHTML=h+h;track.style.animationDuration=Math.max(40,parts.length*4)+'s';}else el('tick').style.display='none';
  // live card
- var lc='';[['USD',2],['EUR',2],['RUB',2]].forEach(function(a){var c=by[a[0]];if(c)lc+='<div class="lc-row"><span>'+(c.nominal>1?c.nominal+' ':'1 ')+c.ccy+'</span><span><b class="num-f">'+fmt(c.rate)+'</b><small class="'+cls(c.diff)+' num-f">'+arrow(c.diff)+' '+fmt(Math.abs(c.diff))+'</small></span></div>';});
+ var lc='';[['USD',2],['EUR',2],['RUB',2],['GBP',2]].forEach(function(a){var c=by[a[0]];if(c)lc+='<div class="lc-row"><span>'+(c.nominal>1?c.nominal+' ':'1 ')+c.ccy+'</span><span><b class="num-f">'+fmt(c.rate)+'</b><small class="'+cls(c.diff)+' num-f">'+arrow(c.diff)+' '+fmt(Math.abs(c.diff))+'</small></span></div>';});
  var g10=gold.filter(function(g){return g.g===10;})[0];
  if(g10)lc+='<div class="lc-row"><span>'+T.gold10+'</span><span><b class="num-f">'+fmt(g10.sale,0)+'</b><small class="flat">'+T.sum+'</small></span></div>';
  if(el('lc-body'))el('lc-body').innerHTML=lc||'<p class="stocks-empty">'+T.nodata+'</p>';
