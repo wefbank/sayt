@@ -745,8 +745,203 @@
    }
   ]
  },
- "updated": "31.12.2026 22:26",
- "errors": {
-  "gold": "ValueError: oltin jadvali topilmadi"
+ "updated": "31.12.2026 22:31",
+ "errors": {},
+ "gold": {
+  "date": "30.12.2026",
+  "source": "cbu.uz",
+  "items": [
+   {
+    "g": 5,
+    "sale": 7517000.0,
+    "buy": 6994000.0
+   },
+   {
+    "g": 10,
+    "sale": 15033000.0,
+    "buy": 13988000.0
+   },
+   {
+    "g": 20,
+    "sale": 30066000.0,
+    "buy": 27975000.0
+   },
+   {
+    "g": 50,
+    "sale": 75166000.0,
+    "buy": 69938000.0
+   },
+   {
+    "g": 100,
+    "sale": 150332000.0,
+    "buy": 139877000.0
+   }
+  ]
+ },
+ "stocks": {
+  "date": "30.12.2026",
+  "source": "uzse.uz",
+  "items": [
+   {
+    "t": "AGMKP",
+    "n": "Olmaliq KMK AJ",
+    "p": 29400.0,
+    "c": null,
+    "d": "30.12.2026",
+    "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ700055K015"
+   },
+   {
+    "t": "KFSK",
+    "n": "Kafolat sug'urta kompaniyasi AJ",
+    "p": 80.0,
+    "c": null,
+    "d": "30.12.2026",
+    "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7001100005"
+   },
+   {
+    "t": "KFSKP",
+    "n": "Kafolat sug'urta kompaniyasi AJ",
+    "p": 4790.0,
+    "c": null,
+    "d": "30.12.2026",
+    "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ700110K018"
+   },
+   {
+    "t": "AGBA",
+    "n": "Agrobank ATB",
+    "p": 539.0,
+    "c": null,
+    "d": "30.12.2026",
+    "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7001560000"
+   },
+   {
+    "t": "AGBAP",
+    "n": "Agrobank ATB",
+    "p": 9800.0,
+    "c": null,
+    "d": "30.12.2026",
+    "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ700156K011"
+   },
+   {
+    "t": "UZPN",
+    "n": "O'zpartamponaj AJ",
+    "p": 8199.0,
+    "c": null,
+    "d": "30.12.2026",
+    "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7005950009"
+   },
+   {
+    "t": "UZGFP",
+    "n": "O'zbekgeofizika AJ",
+    "p": 779.0,
+    "c": null,
+    "d": "30.12.2026",
+    "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ700788K011"
+   },
+   {
+    "t": "HMKB",
+    "n": "Hamkorbank ATB",
+    "p": 110.0,
+    "c": null,
+    "d": "30.12.2026",
+    "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7011340005"
+   },
+   {
+    "t": "HMKBP",
+    "n": "Hamkorbank ATB",
+    "p": 185.99,
+    "c": null,
+    "d": "30.12.2026",
+    "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ701134K017"
+   },
+   {
+    "t": "UZAL",
+    "n": "O'zagrolizing AJ",
+    "p": 6240.0,
+    "c": null,
+    "d": "30.12.2026",
+    "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7011500004"
+   },
+   {
+    "t": "MCBA",
+    "n": "Mikrokreditbank ATB",
+    "p": 1066.99,
+    "c": null,
+    "d": "30.12.2026",
+    "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7015230004"
+   },
+   {
+    "t": "MCBAP",
+    "n": "Mikrokreditbank ATB",
+    "p": 43100.0,
+    "c": null,
+    "d": "30.12.2026",
+    "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ701523K011"
+   },
+   {
+    "t": "BRBN",
+    "n": "Biznesni rivojlantirish banki ATB",
+    "p": 85.97,
+    "c": null,
+    "d": "30.12.2026",
+    "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7018790004"
+   },
+   {
+    "t": "BRBNP",
+    "n": "Biznesni rivojlantirish banki ATB",
+    "p": 1513.36,
+    "c": null,
+    "d": "30.12.2026",
+    "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ701879K017"
+   },
+   {
+    "t": "UZMK",
+    "n": "O'zmetkombinat AJ",
+    "p": 8140.99,
+    "c": null,
+    "d": "30.12.2026",
+    "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7021720006"
+   },
+   {
+    "t": "UZMKP",
+    "n": "O'zmetkombinat AJ",
+    "p": 3815.0,
+    "c": null,
+    "d": "30.12.2026",
+    "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ702172K016"
+   },
+   {
+    "t": "KSCM",
+    "n": "Quvasoycement AJ",
+    "p": 126000.0,
+    "c": null,
+    "d": "28.12.2026",
+    "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7022100000"
+   },
+   {
+    "t": "KVTS",
+    "n": "Kvarts AJ",
+    "p": 3294.9,
+    "c": null,
+    "d": "30.12.2026",
+    "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7025770007"
+   },
+   {
+    "t": "BIOK",
+    "n": "Biokimyo AJ",
+    "p": 14550.0,
+    "c": null,
+    "d": "30.12.2026",
+    "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7025870005"
+   },
+   {
+    "t": "KASU",
+    "n": "Kapital sug'urta AJ",
+    "p": 0.01,
+    "c": null,
+    "d": "30.12.2026",
+    "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7028660007"
+   }
+  ]
  }
 }
