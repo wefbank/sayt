@@ -1,0 +1,8 @@
+{
+ "checked": "01.01.2027 03:05",
+ "ok": true,
+ "problems": [],
+ "warnings": [
+  "manba xatolari: {\"stocks\": \"HTTPError: HTTP Error 502: Bad Gateway\"}"
+ ]
+}
