@@ -1,0 +1,24 @@
+name: Banklar sinovi
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sinov:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/probe_banks.py
+      - run: |
+          git config user.name "wefb-bot"
+          git config user.email "wefbank@gmail.com"
+          git add data/probe
+          git commit -m "Banklar sinovi natijasi" || exit 0
+          git push
