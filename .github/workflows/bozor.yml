@@ -55,7 +55,7 @@ jobs:
 
   navbat:
     needs: yangilash
-    if: always()
+    if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
     timeout-minutes: 70
     steps:
