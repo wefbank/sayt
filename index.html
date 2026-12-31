@@ -208,13 +208,54 @@ tr:last-child td{border-bottom:0}
  .ti{padding:0 16px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tick-track,.rot .w span,.dot{animation:none!important}.rot .w span:first-child{opacity:1}.reveal{opacity:1;transform:none;transition:none}}
+
+/* --- moliya sahifasi --- */
+.nav a[aria-current=page]{color:var(--gold)}
+.lc-f{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.lc-f a{color:var(--gold);font-size:11.5px;letter-spacing:.04em}
+.lc-f a:hover{color:var(--gold2)}
+.ph{border-bottom:1px solid var(--line);background:radial-gradient(50% 80% at 100% 0%,rgba(127,211,154,.06),transparent 60%)}
+.ph .wrap{padding-top:60px;padding-bottom:48px}
+.ph .lead{max-width:680px}
+.ph-upd{margin:14px 0 0;font-size:12px;color:var(--dim)}
+.stale{margin:10px 0 0;font-size:12.5px;color:var(--down)}
+.mol{padding-top:48px}
+.mol .fm{margin-bottom:20px}
+.mol>.wrap>.card{margin-top:20px}
+.q{width:100%;margin:0 0 10px;background:var(--bg2);border:1px solid var(--line2);padding:9px 12px;font-size:14px;color:var(--tx);border-radius:0;outline:none}
+.q:focus{border-color:var(--gold)}
+.conv .lb{display:block;font-size:11px;color:var(--dim);margin:0 0 6px;letter-spacing:.04em}
+.conv .big{width:100%;background:var(--bg2);border:1px solid var(--line2);padding:11px 12px;font-size:18px;color:var(--tx);border-radius:0;outline:none;margin-bottom:12px}
+.conv .big:focus{border-color:var(--gold)}
+.conv .row2{display:grid;grid-template-columns:minmax(0,1fr) 34px minmax(0,1fr);gap:8px;align-items:end;margin-bottom:12px}
+.conv .row2 select{width:100%;background:var(--bg2);border:1px solid var(--line2);padding:9px 8px;font-size:13.5px;color:var(--tx);border-radius:0;outline:none}
+.conv .row2 select:focus{border-color:var(--gold)}
+.conv .res b{font-size:19px;color:#F6F0E2}
+.conv .res .n{font-size:12px}
+.banks .bh{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;flex-wrap:wrap;margin-bottom:6px}
+.banks .bh h3{margin:0;flex:1 1 380px}
+.tabs{display:flex;gap:4px;flex-wrap:wrap}
+.tabs button{background:none;border:1px solid var(--line2);color:var(--tx2);padding:6px 12px;font-size:12px;letter-spacing:.08em;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--gold);border-color:var(--gold);color:#10302A}
+.best{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0 8px}
+.best:empty{display:none}
+.best div{background:var(--bg2);border:1px solid var(--line);padding:12px 14px;display:grid;gap:2px}
+.best span{font-size:11px;color:var(--dim);letter-spacing:.06em;text-transform:uppercase}
+.best b{font-size:20px;font-weight:500;color:#F6F0E2}
+.best em{font-style:normal;font-size:12.5px;color:var(--gold)}
+.banks th.sort{cursor:pointer;user-select:none}
+.banks th.sort:after{content:" ⇅";color:var(--dim);font-size:10px}
+.banks td a{color:var(--tx)}
+.banks td a:hover{color:var(--gold)}
+.best-v{color:var(--up)!important;font-weight:500}
+@media (max-width:640px){.hm{display:none}.best b{font-size:17px}.best div{padding:10px 12px}.ph .wrap{padding-top:40px;padding-bottom:34px}.mol{padding-top:30px}}
 </style>
 </head>
 <body>
 <div class="tick" id="tick" aria-label="Moliya markazi"><div class="tick-track" id="tick-track"><span class="ti">Yuklanmoqda…</span></div></div>
 <header class="hdr"><div class="wrap">
 <a class="logo" href="/" aria-label="WEFB boş sahifa"><img src="/assets/wefb-logo.png" alt="WEFB" width="480" height="123"></a>
-<nav class="nav"><a href="#biz">Biz haqimizda</a><a href="#yonalishlar">Yönalişlar</a><a href="#moliya">Moliya markazi</a><a href="#brendlar">Brendlar</a><a href="#hamkorlik">Hamkorlik</a><span class="lang"><details class="lng"><summary aria-label="Til"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>ÖZ</span><i></i></summary><div class="lng-m"><a href="/" hreflang="uz" lang="uz" aria-current="true"><b>ÖZ</b>Özbekça</a><a href="/ru/" hreflang="ru" lang="ru"><b>RU</b>Русский</a><a href="/en/" hreflang="en" lang="en"><b>EN</b>English</a></div></details></span></nav>
+<nav class="nav"><a href="#biz">Biz haqimizda</a><a href="#yonalishlar">Yönalişlar</a><a href="/moliya/">Moliya markazi</a><a href="#brendlar">Brendlar</a><a href="#hamkorlik">Hamkorlik</a><span class="lang"><details class="lng"><summary aria-label="Til"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>ÖZ</span><i></i></summary><div class="lng-m"><a href="/" hreflang="uz" lang="uz" aria-current="true"><b>ÖZ</b>Özbekça</a><a href="/ru/" hreflang="ru" lang="ru"><b>RU</b>Русский</a><a href="/en/" hreflang="en" lang="en"><b>EN</b>English</a></div></details></span></nav>
 </div></header>
 <main>
 <section class="hero" id="biz"><div class="wrap">
@@ -227,37 +268,13 @@ tr:last-child td{border-bottom:0}
 <aside class="livecard">
 <div class="lc-h"><span><span class="dot"></span>Bugun · <span id="lc-date" class="num-f"></span></span><span>Markaziy bank kursi</span></div>
 <div id="lc-body"><div class="lc-row"><span>Yuklanmoqda…</span></div></div>
-<div class="lc-f">Manba: cbu.uz<span id="lc-eff" class="num-f"></span></div>
+<div class="lc-f"><span>Manba: cbu.uz<span id="lc-eff" class="num-f"></span></span><a href="/moliya/">Barça kurslar →</a></div>
 </aside>
 </div></section>
 
 <section class="sec alt" id="yonalishlar"><div class="wrap">
 <div class="head"><div><h2>Faoliyat kölami</h2></div><p>Biz faoliyatimizni bitta soha bilan çeklamaymiz.</p></div>
 <div class="dirs"><div class="dir reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg><h3>Moliya va investitsiyalar</h3><p>Moliyaviy yeçimlar, sarmoya loyihalari va kapitalni barqaror rivojlantiriş.</p></div><div class="dir reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg><h3>Texnologiyalar</h3><p>Biznes, moliya, ta&#x27;lim va kundalik hayot uçun raqamli platformalar.</p></div><div class="dir reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M8 12v-1.5M10.5 12V8.5M13 12v-2.5"/></svg><h3>Tahlil va maslahat</h3><p>Iqtisodiy va moliyaviy tahlil, strategik qarorlar uçun asosli xulosalar.</p></div><div class="dir reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5"/><path d="M22 9v6"/></svg><h3>Ta&#x27;lim</h3><p>Bilim va malakani yangi bosqiçga olib çiquvçi ta&#x27;lim yeçimlari.</p></div><div class="dir reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21V11l6 4v-4l6 4V6h6v15z"/><path d="M3 21h18"/></svg><h3>Real iqtisodiyot</h3><p>Raqamli xizmatlardan zamonaviy texnika va işlab çiqarişgaça.</p></div><a class="dir new reveal" href="#hamkorlik"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg><h3>Yangi yönalişlar</h3><p>Hamkorlik va yangi loyihalar uçun oçiqmiz.</p></a></div>
-</div></section>
-
-<section class="sec" id="moliya"><div class="wrap">
-<div class="head"><div><span class="kicker">Bugun</span><h2>Moliya markazi</h2></div><p>Rasmiy manbalardan har soatda yangilanadigan asosiy moliyaviy körsatkiçlar.</p></div>
-<div class="fm">
-<div class="card reveal"><h3>Valyuta kurslari <small>Manba: cbu.uz · <span id="cur-date" class="num-f"></span></small></h3>
-<table><tbody id="cur-body"><tr><td class="n">Yuklanmoqda…</td></tr></tbody></table>
-<button class="more" id="cur-more" style="display:none">Barça valyutalar →</button>
-<div class="conv"><h3 class="sub">Konvertor</h3>
-<div class="row"><input id="cv-amt" type="text" inputmode="decimal" value="100" aria-label="Miqdor"><select id="cv-ccy" aria-label="Valyuta kurslari"></select><button class="swap" id="cv-swap" type="button" aria-label="Almaştiriş" title="Almaştiriş">⇅</button></div>
-<div class="res"><span class="n" id="cv-from">USD</span><b class="num-f" id="cv-out">—</b></div>
-</div>
-</div>
-<div class="side">
-<div class="card reveal"><h3>Oltin quymalar <small>cbu.uz · <span id="gold-date" class="num-f"></span></small></h3>
-<table><thead><tr><th>Oğirligi</th><th>Sotiş</th><th>Qaytarib sotib oliş</th></tr></thead><tbody id="gold-body"></tbody></table>
-</div>
-<div class="card reveal"><h3>Aksiyalar <small>uzse.uz <span id="st-date" class="num-f"></span></small></h3>
-<p class="stocks-empty" id="st-empty">Aksiyalar ma&#x27;lumoti tez orada qöşiladi.</p>
-<table id="st-wrap" style="display:none"><thead><tr><th>Kompaniya</th><th>Narx</th><th>Sana</th></tr></thead><tbody id="st-body"></tbody></table>
-</div>
-</div>
-</div>
-<p class="fm-note">Ma&#x27;lumotlar tanişiş uçun berilgan va investitsiya tavsiyasi hisoblanmaydi. Yangilangan: <span id="fm-upd" class="num-f"></span></p>
 </div></section>
 
 <section class="sec alt"><div class="wrap">
@@ -292,7 +309,7 @@ tr:last-child td{border-bottom:0}
 <span class="mail"><em>Aloqa uçun</em><a href="mailto:info@wefb.uz">info@wefb.uz</a></span>
 <span class="copy">© <span id="yr">2026</span> WEFB</span>
 </div></footer>
-<script>window.__T={"cbu": "Markaziy bank kursi", "gold": "Oltin quymalar", "gold10": "Oltin, 10 g", "stocks": "Aksiyalar", "sum": "söm", "nodata": "Ma'lumot vaqtinça mavjud emas", "eff": "{d} dan amalda"};</script>
+<script>window.__T={"cbu": "Markaziy bank kursi", "gold": "Oltin quymalar", "gold10": "Oltin, 10 g", "stocks": "Aksiyalar", "sum": "söm", "nodata": "Ma'lumot vaqtinça mavjud emas", "eff": "{d} dan amalda", "sumname": "Özbek sömi", "bestbuy": "Eng yuqori sotib oliş", "bestsell": "Eng arzon sotiş"};</script>
 <script>
 (function(){
 var T=window.__T, lang=document.documentElement.lang;
@@ -325,29 +342,62 @@ function render(D){
  var lc='';[['USD',2],['EUR',2],['RUB',2]].forEach(function(a){var c=by[a[0]];if(c)lc+='<div class="lc-row"><span>'+(c.nominal>1?c.nominal+' ':'1 ')+c.ccy+'</span><span><b class="num-f">'+fmt(c.rate)+'</b><small class="'+cls(c.diff)+' num-f">'+arrow(c.diff)+' '+fmt(Math.abs(c.diff))+'</small></span></div>';});
  var g10=gold.filter(function(g){return g.g===10;})[0];
  if(g10)lc+='<div class="lc-row"><span>'+T.gold10+'</span><span><b class="num-f">'+fmt(g10.sale,0)+'</b><small class="flat">'+T.sum+'</small></span></div>';
- el('lc-body').innerHTML=lc||'<p class="stocks-empty">'+T.nodata+'</p>';
- (function(){var p=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Tashkent',day:'2-digit',month:'2-digit',year:'numeric'}).formatToParts(new Date()),o={};p.forEach(function(x){o[x.type]=x.value;});el('lc-date').textContent=o.day+'.'+o.month+'.'+o.year;})();
- el('lc-eff').textContent=D.currency&&D.currency.date?' · '+T.eff.replace('{d}',D.currency.date):'';
- // currency table
- var main=['USD','EUR','RUB','GBP','CNY','KZT','TRY','AED','JPY','CHF'];
- function rows(list){return list.map(function(c){return '<tr><td><span class="c">'+c.ccy+'</span> <span class="n">'+nm(c)+'</span></td><td class="num-f">'+(c.nominal>1?c.nominal+' = ':'')+fmt(c.rate)+'</td><td class="num-f '+cls(c.diff)+'">'+arrow(c.diff)+' '+fmt(Math.abs(c.diff))+'</td></tr>';}).join('');}
- var mainList=main.map(function(k){return by[k];}).filter(Boolean);
- var tb=el('cur-body');tb.innerHTML=rows(mainList);
- var more=el('cur-more');
- if(cur.length>mainList.length){more.style.display='';more.onclick=function(){tb.innerHTML=rows(cur);more.style.display='none';};}
- el('cur-date').textContent=D.currency?D.currency.date:'';
- // converter
- var sel=el('cv-ccy'),inp=el('cv-amt'),out=el('cv-out'),dir=1;
- sel.innerHTML=cur.map(function(c){return '<option value="'+c.ccy+'"'+(c.ccy==='USD'?' selected':'')+'>'+c.ccy+'</option>';}).join('');
- function calc(){var c=by[sel.value];if(!c){out.textContent='—';return;}var a=parseFloat(String(inp.value).replace(/\s/g,'').replace(',','.'))||0;var per=c.rate/c.nominal;
-  out.textContent=dir===1?fmt(a*per)+' '+T.sum:fmt(a/per)+' '+c.ccy;el('cv-from').textContent=dir===1?c.ccy:T.sum;}
- inp.oninput=calc;sel.onchange=calc;el('cv-swap').onclick=function(){dir=-dir;calc();};calc();
- // gold
- el('gold-body').innerHTML=gold.length?gold.map(function(g){return '<tr><td>'+g.g+' g</td><td class="num-f">'+fmt(g.sale,0)+'</td><td class="num-f">'+fmt(g.buy,0)+'</td></tr>';}).join(''):'<tr><td colspan="3" class="n">'+T.nodata+'</td></tr>';
- el('gold-date').textContent=D.gold?D.gold.date:'';
- // stocks
- if(st.length){el('st-body').innerHTML=st.slice(0,8).map(function(s){return '<tr><td><a href="'+(s.u||'https://uzse.uz')+'" target="_blank" rel="noopener"><span class="c">'+s.t+'</span> <span class="n">'+(s.n||'')+'</span></a></td><td class="num-f">'+fmt(s.p,s.p%1?2:0)+'</td><td class="num-f n">'+(s.d||'')+'</td></tr>';}).join('');el('st-wrap').style.display='';el('st-empty').style.display='none';el('st-date').textContent=D.stocks.date||'';}
- el('fm-upd').textContent=D.updated||'';
+ if(el('lc-body'))el('lc-body').innerHTML=lc||'<p class="stocks-empty">'+T.nodata+'</p>';
+ if(el('lc-date'))(function(){var p=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Tashkent',day:'2-digit',month:'2-digit',year:'numeric'}).formatToParts(new Date()),o={};p.forEach(function(x){o[x.type]=x.value;});el('lc-date').textContent=o.day+'.'+o.month+'.'+o.year;})();
+ if(el('lc-eff'))el('lc-eff').textContent=D.currency&&D.currency.date?' · '+T.eff.replace('{d}',D.currency.date):'';
+ // --- moliya sahifasi
+ function today(){var p=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Tashkent',day:'2-digit',month:'2-digit',year:'numeric'}).formatToParts(new Date()),o={};p.forEach(function(x){o[x.type]=x.value;});return o.day+'.'+o.month+'.'+o.year;}
+ if(el('ph-date'))el('ph-date').textContent=today();
+ if(el('fm-upd'))el('fm-upd').textContent=D.updated||'—';
+ if(el('stale')&&D.updated){var m=D.updated.match(/(\d{2})\.(\d{2})\.(\d{4}) (\d{2}):(\d{2})/);if(m){var t0=Date.UTC(+m[3],+m[2]-1,+m[1],+m[4]-5,+m[5]);if(Date.now()-t0>4*3600e3)el('stale').hidden=false;}}
+ // MB kurslari
+ var tb=el('cur-body');
+ if(tb){
+  var main=['USD','EUR','RUB','GBP','CNY','KZT','TRY','AED','JPY','CHF','KRW','KGS','TJS'];
+  var rows=function(list){return list.map(function(c){return '<tr><td><span class="c">'+c.ccy+'</span> <span class="n">'+nm(c)+'</span></td><td class="num-f">'+(c.nominal>1?c.nominal+' = ':'')+fmt(c.rate)+'</td><td class="num-f '+cls(c.diff)+'">'+arrow(c.diff)+' '+fmt(Math.abs(c.diff))+'</td></tr>';}).join('')||'<tr><td class="n">—</td></tr>';};
+  var mainList=main.map(function(k){return by[k];}).filter(Boolean), all=false, q=el('cur-q'), more=el('cur-more');
+  var draw=function(){var v=(q&&q.value||'').trim().toLowerCase();var list=v?cur.filter(function(c){return (c.ccy+' '+nm(c)+' '+c.ru+' '+c.en).toLowerCase().indexOf(v)>=0;}):(all?cur:mainList);tb.innerHTML=rows(list);if(more)more.style.display=(!v&&!all&&cur.length>mainList.length)?'':'none';};
+  if(more)more.onclick=function(){all=true;draw();};
+  if(q)q.oninput=draw;
+  draw();
+  if(el('cur-date'))el('cur-date').textContent=D.currency?D.currency.date:'';
+ }
+ // kalkulyator (har qanday valyutadan har qanday valyutaga, so'm orqali)
+ var fs=el('cv-from'),ts=el('cv-to'),inp=el('cv-amt'),out=el('cv-out');
+ if(fs&&ts&&inp){
+  var opts='<option value="UZS">UZS — '+T.sumname+'</option>'+cur.map(function(c){return '<option value="'+c.ccy+'">'+c.ccy+' — '+nm(c)+'</option>';}).join('');
+  fs.innerHTML=opts;ts.innerHTML=opts;fs.value='USD';ts.value='UZS';
+  var per=function(k){if(k==='UZS')return 1;var c=by[k];return c?c.rate/c.nominal:null;};
+  var calc=function(){var a=parseFloat(String(inp.value).replace(/[\s\u00a0]/g,'').replace(',','.'));var pf=per(fs.value),pt=per(ts.value);
+   if(isNaN(a)||!pf||!pt){out.textContent='—';el('cv-eq').textContent='';return;}
+   var r=a*pf/pt;out.textContent=fmt(r,r>=100?2:4)+' '+ts.value;el('cv-eq').textContent='1 '+fs.value+' = '+fmt(pf/pt,pf/pt>=100?2:4)+' '+ts.value;};
+  inp.oninput=calc;fs.onchange=calc;ts.onchange=calc;el('cv-swap').onclick=function(){var x=fs.value;fs.value=ts.value;ts.value=x;calc();};calc();
+ }
+ // oltin
+ if(el('gold-body')){el('gold-body').innerHTML=gold.length?gold.map(function(g){return '<tr><td>'+g.g+' g</td><td class="num-f">'+fmt(g.sale,0)+'</td><td class="num-f">'+fmt(g.buy,0)+'</td></tr>';}).join(''):'<tr><td colspan="3" class="n">'+T.nodata+'</td></tr>';
+  el('gold-date').textContent=D.gold?D.gold.date:'';}
+ // aksiyalar
+ if(el('st-body')&&st.length){el('st-body').innerHTML=st.map(function(s){return '<tr><td><a href="'+(s.u||'https://uzse.uz')+'" target="_blank" rel="noopener"><span class="c">'+s.t+'</span> <span class="n">'+(s.n||'')+'</span></a></td><td class="num-f">'+fmt(s.p,s.p%1?2:0)+'</td><td class="num-f n">'+(s.d||'')+'</td></tr>';}).join('');el('st-wrap').style.display='';el('st-empty').style.display='none';el('st-date').textContent=D.stocks.date||'';}
+ // banklar kurslari
+ var bk=(D.banks&&D.banks.items)||[];
+ if(D.banks&&D.banks.date){var bm=D.banks.date.match(/(\d{2})\.(\d{2})\.(\d{4})/);if(bm&&(Date.now()-Date.UTC(+bm[3],+bm[2]-1,+bm[1]))>3*864e5)bk=[];}
+ if(el('bk-body')&&bk.length){
+  var ccys=['USD','EUR','RUB','GBP'].filter(function(k){return bk.filter(function(b){return b.r&&b.r[k];}).length>=2;});
+  var curK=ccys[0],sortK=1,sortDir=-1;
+  el('bk-tabs').innerHTML=ccys.map(function(k){return '<button type="button" role="tab" data-c="'+k+'">'+k+'</button>';}).join('');
+  var drawB=function(){
+   [].forEach.call(el('bk-tabs').children,function(b){b.setAttribute('aria-selected',b.getAttribute('data-c')===curK?'true':'false');});
+   var list=bk.filter(function(b){return b.r&&b.r[curK];}).map(function(b){return {n:b.n,u:b.u,t:b.t,buy:b.r[curK][0],sell:b.r[curK][1]};});
+   var bb=Math.max.apply(null,list.map(function(x){return x.buy||0;})),bs=Math.min.apply(null,list.map(function(x){return x.sell||1e15;}));
+   list.sort(function(a,b){var ka=sortK===1?a.buy:a.sell,kb=sortK===1?b.buy:b.sell;return ((ka||0)-(kb||0))*sortDir;});
+   el('bk-body').innerHTML=list.map(function(x){return '<tr><td><a href="'+x.u+'" target="_blank" rel="noopener">'+x.n+'</a></td><td class="num-f'+(x.buy===bb?' best-v':'')+'">'+fmt(x.buy,0)+'</td><td class="num-f'+(x.sell===bs?' best-v':'')+'">'+fmt(x.sell,0)+'</td><td class="num-f n hm">'+(x.t||'')+'</td></tr>';}).join('');
+   var nb=list.filter(function(x){return x.buy===bb;})[0],ns=list.filter(function(x){return x.sell===bs;})[0];
+   el('bk-best').innerHTML=(nb?'<div><span>'+T.bestbuy+'</span><b class="num-f">'+fmt(bb,0)+'</b><em>'+nb.n+'</em></div>':'')+(ns?'<div><span>'+T.bestsell+'</span><b class="num-f">'+fmt(bs,0)+'</b><em>'+ns.n+'</em></div>':'');
+  };
+  el('bk-tabs').onclick=function(ev){var c=ev.target.getAttribute('data-c');if(c){curK=c;drawB();}};
+  [].forEach.call(document.querySelectorAll('#bk-wrap th.sort'),function(th){th.onclick=function(){var k=+th.getAttribute('data-k');if(sortK===k)sortDir=-sortDir;else{sortK=k;sortDir=k===1?-1:1;}drawB();};});
+  if(curK){el('bk-wrap').style.display='';el('bk-empty').style.display='none';drawB();}
+ }
 }
 })();
 </script>

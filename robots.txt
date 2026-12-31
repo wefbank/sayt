@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /data/probe/
+
+Sitemap: https://wefb.uz/sitemap.xml
