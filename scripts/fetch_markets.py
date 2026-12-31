@@ -144,7 +144,15 @@ def main():
             old = {}
     out = dict(old)
     errors = {}
-    for key, fn in [("currency", fetch_currency), ("gold", fetch_gold), ("stocks", fetch_stocks)]:
+    def fetch_stocks_all():
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        from fetch_stocks import fetch_stocks as fs
+        val, errs = fs()
+        if errs:
+            errors["stocks_info"] = errs
+        return val
+
+    for key, fn in [("currency", fetch_currency), ("gold", fetch_gold), ("stocks", fetch_stocks_all)]:
         try:
             val = fn()
             if val:

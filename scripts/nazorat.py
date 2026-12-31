@@ -76,6 +76,32 @@ def main():
         elif c.get("rate") and abs(c.get("diff", 0)) > 0.1 * c["rate"]:
             warnings.append(f"{k}: bir kunda 10% dan ortiq o'zgarish ({c['diff']})")
 
+    # aksiyalar nazoratchisi: birja ro'yxati, yangi/chiqarilgan kompaniyalar, narxlar
+    st = d.get("stocks", {})
+    lc = st.get("listing_checked", "")
+    try:
+        lct = datetime.strptime(lc, "%d.%m.%Y %H:%M").replace(tzinfo=TZ)
+        if NOW - lct > timedelta(days=2):
+            warnings.append(f"aksiyalar: birja ro'yxati {lc} dan beri tekshirilmadi")
+    except Exception:
+        warnings.append("aksiyalar: birja ro'yxati hali tekshirilmagan")
+    for ev in st.get("events", []):
+        evt = pdate(ev.get("d", ""))
+        if evt and (TODAY - evt).days <= 1:
+            what = "yangi kompaniya qo'shildi" if ev.get("e") == "new" else "kompaniya ro'yxatdan chiqarildi"
+            warnings.append(f"aksiyalar: {what}: {ev.get('t')} {ev.get('n')}")
+    items = st.get("items", [])
+    if items:
+        priced = [x for x in items if x.get("p")]
+        if len(priced) < 0.5 * len(items):
+            warnings.append(f"aksiyalar: narxi bor {len(priced)} / {len(items)} — narxlar to'liq yangilanmagan")
+        for x in items:
+            if x.get("p") is not None and x["p"] <= 0:
+                problems.append(f"aksiya {x['t']}: narx noto'g'ri ({x['p']})")
+            xd = pdate(x.get("d", "")) if x.get("d") else None
+            if xd and xd > TODAY + timedelta(days=1):
+                problems.append(f"aksiya {x['t']}: kelajakdagi sana {x['d']}")
+
     for b in d.get("banks", {}).get("items", []):
         for k, (buy, sell) in b.get("r", {}).items():
             if buy > sell:
