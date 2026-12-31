@@ -1,0 +1,752 @@
+{
+ "currency": {
+  "date": "31.12.2026",
+  "source": "cbu.uz",
+  "items": [
+   {
+    "ccy": "USD",
+    "code": "840",
+    "nominal": 1,
+    "rate": 12303.85,
+    "diff": 2.19,
+    "uz": "AQSH dollari",
+    "ru": "Доллар США",
+    "en": "US Dollar"
+   },
+   {
+    "ccy": "EUR",
+    "code": "978",
+    "nominal": 1,
+    "rate": 13049.46,
+    "diff": -87.48,
+    "uz": "EVRO",
+    "ru": "Евро",
+    "en": "Euro"
+   },
+   {
+    "ccy": "RUB",
+    "code": "643",
+    "nominal": 1,
+    "rate": 147.66,
+    "diff": -2.17,
+    "uz": "Rossiya rubli",
+    "ru": "Российский рубль",
+    "en": "Russian Ruble"
+   },
+   {
+    "ccy": "GBP",
+    "code": "826",
+    "nominal": 1,
+    "rate": 15634.5,
+    "diff": -104.24,
+    "uz": "Angliya funt sterlingi",
+    "ru": "Фунт стерлингов",
+    "en": "Pound Sterling"
+   },
+   {
+    "ccy": "CNY",
+    "code": "156",
+    "nominal": 1,
+    "rate": 1846.84,
+    "diff": 3.2,
+    "uz": "Xitoy yuani",
+    "ru": "Юань ренминби",
+    "en": "Yuan Renminbi"
+   },
+   {
+    "ccy": "KZT",
+    "code": "398",
+    "nominal": 1,
+    "rate": 27.13,
+    "diff": -0.01,
+    "uz": "Qozog‘iston tengesi",
+    "ru": "Казахстанский тенге",
+    "en": "Kazakhstan Tenge"
+   },
+   {
+    "ccy": "TRY",
+    "code": "949",
+    "nominal": 1,
+    "rate": 237.97,
+    "diff": -0.08,
+    "uz": "Turkiya lirasi",
+    "ru": "Турецкая лира",
+    "en": "Turkish Lira"
+   },
+   {
+    "ccy": "AED",
+    "code": "784",
+    "nominal": 1,
+    "rate": 3350.08,
+    "diff": 0.78,
+    "uz": "BAA dirhami",
+    "ru": "Дирхам ОАЭ",
+    "en": "UAE Dirham"
+   },
+   {
+    "ccy": "JPY",
+    "code": "392",
+    "nominal": 1,
+    "rate": 75.73,
+    "diff": 0.15,
+    "uz": "Yaponiya iyenasi",
+    "ru": "Иена",
+    "en": "Japan Yen"
+   },
+   {
+    "ccy": "CHF",
+    "code": "756",
+    "nominal": 1,
+    "rate": 14163.52,
+    "diff": -53.12,
+    "uz": "Shveytsariya franki",
+    "ru": "Швейцарский франк",
+    "en": "Swiss Franc"
+   },
+   {
+    "ccy": "KRW",
+    "code": "410",
+    "nominal": 1,
+    "rate": 9.23,
+    "diff": -0.01,
+    "uz": "Koreya Respublikasi voni",
+    "ru": "Вона Республики Корея",
+    "en": "The Korean Republic Won"
+   },
+   {
+    "ccy": "KGS",
+    "code": "417",
+    "nominal": 1,
+    "rate": 140.65,
+    "diff": 0.02,
+    "uz": "Qirg‘iz somi",
+    "ru": "Киргизский сом",
+    "en": "Kyrgyzstan Som"
+   },
+   {
+    "ccy": "TJS",
+    "code": "972",
+    "nominal": 1,
+    "rate": 1331.59,
+    "diff": 0.96,
+    "uz": "Tojikiston somonisi",
+    "ru": "Сомони",
+    "en": "Tajikistan Somoni"
+   },
+   {
+    "ccy": "AFN",
+    "code": "971",
+    "nominal": 1,
+    "rate": 184.63,
+    "diff": 1.27,
+    "uz": "Afg‘oniston afg‘onisi",
+    "ru": "Афгани",
+    "en": "AF Afghani"
+   },
+   {
+    "ccy": "AMD",
+    "code": "051",
+    "nominal": 1,
+    "rate": 34.5,
+    "diff": -0.06,
+    "uz": "Armaniston drami",
+    "ru": "Армянский драм",
+    "en": "Armenian Dram"
+   },
+   {
+    "ccy": "ARS",
+    "code": "032",
+    "nominal": 1,
+    "rate": 7.55,
+    "diff": 0.0,
+    "uz": "Argentina pesosi",
+    "ru": "Аргентинское песо",
+    "en": "Argentine Peso"
+   },
+   {
+    "ccy": "AUD",
+    "code": "036",
+    "nominal": 1,
+    "rate": 7971.66,
+    "diff": -39.18,
+    "uz": "Avstraliya dollari",
+    "ru": "Австралийский доллар",
+    "en": "Australian Dollar"
+   },
+   {
+    "ccy": "AZN",
+    "code": "944",
+    "nominal": 1,
+    "rate": 7237.56,
+    "diff": 1.29,
+    "uz": "Ozarbayjon manati",
+    "ru": "Азербайджанский манат",
+    "en": "Azerbaijan Manat"
+   },
+   {
+    "ccy": "BDT",
+    "code": "050",
+    "nominal": 1,
+    "rate": 98.23,
+    "diff": -0.07,
+    "uz": "Bangladesh takasi",
+    "ru": "Бангладешская така",
+    "en": "Bangladesh Taka"
+   },
+   {
+    "ccy": "BHD",
+    "code": "048",
+    "nominal": 1,
+    "rate": 32627.55,
+    "diff": 5.81,
+    "uz": "Bahrayn dinori",
+    "ru": "Бахрейнский динар",
+    "en": "Bahraini Dinar"
+   },
+   {
+    "ccy": "BND",
+    "code": "096",
+    "nominal": 1,
+    "rate": 9450.69,
+    "diff": -10.67,
+    "uz": "Bruney dollari",
+    "ru": "Брунейский доллар",
+    "en": "Brunei Dollar"
+   },
+   {
+    "ccy": "BRL",
+    "code": "986",
+    "nominal": 1,
+    "rate": 2167.16,
+    "diff": 2.59,
+    "uz": "Braziliya reali",
+    "ru": "Бразильский реал",
+    "en": "Brazilian Real"
+   },
+   {
+    "ccy": "BYN",
+    "code": "933",
+    "nominal": 1,
+    "rate": 4068.06,
+    "diff": -24.72,
+    "uz": "Belorus rubli",
+    "ru": "Белорусский рубль",
+    "en": "Belarusian Ruble"
+   },
+   {
+    "ccy": "CAD",
+    "code": "124",
+    "nominal": 1,
+    "rate": 8523.03,
+    "diff": -36.43,
+    "uz": "Kanada dollari",
+    "ru": "Канадский доллар",
+    "en": "Canadian Dollar"
+   },
+   {
+    "ccy": "CUP",
+    "code": "192",
+    "nominal": 1,
+    "rate": 512.66,
+    "diff": 0.09,
+    "uz": "Kuba pesosi",
+    "ru": "Кубинское песо",
+    "en": "Cuban Peso"
+   },
+   {
+    "ccy": "CZK",
+    "code": "203",
+    "nominal": 1,
+    "rate": 532.84,
+    "diff": -2.53,
+    "uz": "Chexiya kronasi",
+    "ru": "Чешская крона",
+    "en": "Czech Koruna"
+   },
+   {
+    "ccy": "DKK",
+    "code": "208",
+    "nominal": 1,
+    "rate": 1745.7,
+    "diff": -11.83,
+    "uz": "Daniya kronasi",
+    "ru": "Датская крона",
+    "en": "Danish Krone"
+   },
+   {
+    "ccy": "DZD",
+    "code": "012",
+    "nominal": 1,
+    "rate": 87.61,
+    "diff": -0.2,
+    "uz": "Jazoir dinori",
+    "ru": "Алжирский динар",
+    "en": "Algerian Dinar"
+   },
+   {
+    "ccy": "EGP",
+    "code": "818",
+    "nominal": 1,
+    "rate": 230.0,
+    "diff": 1.26,
+    "uz": "Misr funti",
+    "ru": "Египетский фунт",
+    "en": "Egyptian Pound"
+   },
+   {
+    "ccy": "GEL",
+    "code": "981",
+    "nominal": 1,
+    "rate": 4763.4,
+    "diff": 4.54,
+    "uz": "Gruziya larisi",
+    "ru": "Грузинский лари",
+    "en": "Georgian Lari"
+   },
+   {
+    "ccy": "HKD",
+    "code": "344",
+    "nominal": 1,
+    "rate": 1569.01,
+    "diff": -0.6,
+    "uz": "Gongkong dollari",
+    "ru": "Гонгконгский доллар",
+    "en": "Hong Kong Dollar"
+   },
+   {
+    "ccy": "HUF",
+    "code": "348",
+    "nominal": 1,
+    "rate": 35.9,
+    "diff": -0.02,
+    "uz": "Vengriya forinti",
+    "ru": "Венгерский форинт",
+    "en": "Hungarian Forint"
+   },
+   {
+    "ccy": "IDR",
+    "code": "360",
+    "nominal": 10,
+    "rate": 6.66,
+    "diff": -0.01,
+    "uz": "Indoneziya rupiyasi",
+    "ru": "Рупия",
+    "en": "Rupiah"
+   },
+   {
+    "ccy": "ILS",
+    "code": "376",
+    "nominal": 1,
+    "rate": 3704.86,
+    "diff": 6.67,
+    "uz": "Isroil shekeli",
+    "ru": "Новый израильский шекель",
+    "en": "New Israeli Sheqel"
+   },
+   {
+    "ccy": "INR",
+    "code": "356",
+    "nominal": 1,
+    "rate": 131.34,
+    "diff": -0.13,
+    "uz": "Hindiston rupiyasi",
+    "ru": "Индийская рупия",
+    "en": "Indian Rupee"
+   },
+   {
+    "ccy": "IQD",
+    "code": "368",
+    "nominal": 1,
+    "rate": 8.12,
+    "diff": 0.01,
+    "uz": "Iroq dinori",
+    "ru": "Иракский динар",
+    "en": "Iraqi Dinar"
+   },
+   {
+    "ccy": "IRR",
+    "code": "364",
+    "nominal": 10,
+    "rate": 0.06,
+    "diff": 0.0,
+    "uz": "Eron riali",
+    "ru": "Иранский риал",
+    "en": "Iranian Rial"
+   },
+   {
+    "ccy": "ISK",
+    "code": "352",
+    "nominal": 1,
+    "rate": 96.67,
+    "diff": -0.17,
+    "uz": "Islandiya kronasi",
+    "ru": "Исландская крона",
+    "en": "Iceland Krona"
+   },
+   {
+    "ccy": "JOD",
+    "code": "400",
+    "nominal": 1,
+    "rate": 17353.81,
+    "diff": 3.09,
+    "uz": "Iordaniya dinori",
+    "ru": "Иорданский динар",
+    "en": "Jordanian Dinar"
+   },
+   {
+    "ccy": "KHR",
+    "code": "116",
+    "nominal": 1,
+    "rate": 3.01,
+    "diff": 0.0,
+    "uz": "Kambodja riyeli",
+    "ru": "Риель",
+    "en": "Riel"
+   },
+   {
+    "ccy": "KWD",
+    "code": "414",
+    "nominal": 1,
+    "rate": 39638.69,
+    "diff": -18.5,
+    "uz": "Quvayt dinori",
+    "ru": "Кувейтский динар",
+    "en": "Kuwaiti Dinar"
+   },
+   {
+    "ccy": "LAK",
+    "code": "418",
+    "nominal": 1,
+    "rate": 0.54,
+    "diff": 0.0,
+    "uz": "Laos kipisi",
+    "ru": "Лаосский кип",
+    "en": "Lao Kip"
+   },
+   {
+    "ccy": "LBP",
+    "code": "422",
+    "nominal": 1,
+    "rate": 0.14,
+    "diff": 0.0,
+    "uz": "Livan funti",
+    "ru": "Ливанский фунт",
+    "en": "Lebanese Pound"
+   },
+   {
+    "ccy": "LYD",
+    "code": "434",
+    "nominal": 1,
+    "rate": 1876.33,
+    "diff": -1.59,
+    "uz": "Liviya dinori",
+    "ru": "Ливийский динар",
+    "en": "Libyan Dinar"
+   },
+   {
+    "ccy": "MAD",
+    "code": "504",
+    "nominal": 1,
+    "rate": 1191.71,
+    "diff": -10.19,
+    "uz": "Marokash dirhami",
+    "ru": "Марокканский дирхам",
+    "en": "Moroccan Dirham"
+   },
+   {
+    "ccy": "MDL",
+    "code": "498",
+    "nominal": 1,
+    "rate": 655.86,
+    "diff": 0.41,
+    "uz": "Moldaviya leyi",
+    "ru": "Молдавский лей",
+    "en": "Moldovan Leu"
+   },
+   {
+    "ccy": "MMK",
+    "code": "104",
+    "nominal": 1,
+    "rate": 5.86,
+    "diff": 0.0,
+    "uz": "Myanma kyati",
+    "ru": "Мьянманский кьят",
+    "en": "Kyat"
+   },
+   {
+    "ccy": "MNT",
+    "code": "496",
+    "nominal": 1,
+    "rate": 3.39,
+    "diff": 0.0,
+    "uz": "Mongoliya tugriki",
+    "ru": "Монгольский тугpик",
+    "en": "Tugrik"
+   },
+   {
+    "ccy": "MXN",
+    "code": "484",
+    "nominal": 1,
+    "rate": 616.99,
+    "diff": -1.44,
+    "uz": "Meksika pesosi",
+    "ru": "Мексиканское песо",
+    "en": "Mexican Peso"
+   },
+   {
+    "ccy": "MYR",
+    "code": "458",
+    "nominal": 1,
+    "rate": 2952.33,
+    "diff": -5.16,
+    "uz": "Malayziya ringgiti",
+    "ru": "Малайзийский ринггит",
+    "en": "Malaysian Ringgit"
+   },
+   {
+    "ccy": "NOK",
+    "code": "578",
+    "nominal": 1,
+    "rate": 1230.43,
+    "diff": -6.93,
+    "uz": "Norvegiya kronasi",
+    "ru": "Норвежская крона",
+    "en": "Norwegian Krone"
+   },
+   {
+    "ccy": "NZD",
+    "code": "554",
+    "nominal": 1,
+    "rate": 6587.48,
+    "diff": -30.81,
+    "uz": "Yangi Zelandiya dollari",
+    "ru": "Новозеландский доллар",
+    "en": "New Zealand Dollar"
+   },
+   {
+    "ccy": "OMR",
+    "code": "512",
+    "nominal": 1,
+    "rate": 31958.05,
+    "diff": 5.69,
+    "uz": "Ummon riali",
+    "ru": "Оманский риал",
+    "en": "Rial Omani"
+   },
+   {
+    "ccy": "PHP",
+    "code": "608",
+    "nominal": 1,
+    "rate": 191.46,
+    "diff": 0.1,
+    "uz": "Filippin pesosi",
+    "ru": "Филиппинское песо",
+    "en": "Philippine Piso"
+   },
+   {
+    "ccy": "PKR",
+    "code": "586",
+    "nominal": 1,
+    "rate": 44.56,
+    "diff": 0.07,
+    "uz": "Pokiston rupiyasi",
+    "ru": "Пакистанская рупия",
+    "en": "Pakistan Rupee"
+   },
+   {
+    "ccy": "PLN",
+    "code": "985",
+    "nominal": 1,
+    "rate": 2940.2,
+    "diff": -19.78,
+    "uz": "Polsha zlotiysi",
+    "ru": "Злотый",
+    "en": "Polish Zloty"
+   },
+   {
+    "ccy": "QAR",
+    "code": "634",
+    "nominal": 1,
+    "rate": 3375.26,
+    "diff": 0.97,
+    "uz": "Qatar riali",
+    "ru": "Катарский риал",
+    "en": "Qatari Rial"
+   },
+   {
+    "ccy": "RON",
+    "code": "946",
+    "nominal": 1,
+    "rate": 2438.82,
+    "diff": -16.26,
+    "uz": "Ruminiya leyi",
+    "ru": "Румынский лей",
+    "en": "Romanian Leu"
+   },
+   {
+    "ccy": "RSD",
+    "code": "941",
+    "nominal": 1,
+    "rate": 111.11,
+    "diff": -0.75,
+    "uz": "Serbiya dinori",
+    "ru": "Сербский динар",
+    "en": "Serbian Dinar"
+   },
+   {
+    "ccy": "SAR",
+    "code": "682",
+    "nominal": 1,
+    "rate": 3278.75,
+    "diff": 1.19,
+    "uz": "Saudiya Arabistoni riali",
+    "ru": "Саудовский риял",
+    "en": "Saudi Riyal"
+   },
+   {
+    "ccy": "SDG",
+    "code": "938",
+    "nominal": 1,
+    "rate": 20.5,
+    "diff": 0.0,
+    "uz": "Sudan funti",
+    "ru": "Суданский фунт",
+    "en": "Sudanese Pound"
+   },
+   {
+    "ccy": "SEK",
+    "code": "752",
+    "nominal": 1,
+    "rate": 1163.46,
+    "diff": -6.42,
+    "uz": "Shvetsiya kronasi",
+    "ru": "Шведская крона",
+    "en": "Swedish Krona"
+   },
+   {
+    "ccy": "SGD",
+    "code": "702",
+    "nominal": 1,
+    "rate": 9450.69,
+    "diff": -10.67,
+    "uz": "Singapur dollari",
+    "ru": "Сингапурский доллар",
+    "en": "Singapore Dollar"
+   },
+   {
+    "ccy": "SYP",
+    "code": "760",
+    "nominal": 1,
+    "rate": 100.85,
+    "diff": 0.03,
+    "uz": "Suriya funti",
+    "ru": "Сирийский фунт",
+    "en": "Syrian Pound"
+   },
+   {
+    "ccy": "THB",
+    "code": "764",
+    "nominal": 1,
+    "rate": 362.14,
+    "diff": 0.22,
+    "uz": "Tailand bati",
+    "ru": "Бат",
+    "en": "Baht"
+   },
+   {
+    "ccy": "TMT",
+    "code": "934",
+    "nominal": 1,
+    "rate": 3515.39,
+    "diff": 0.63,
+    "uz": "Turkmaniston manati",
+    "ru": "Новый туркменский манат",
+    "en": "Turkmenistan New Manat"
+   },
+   {
+    "ccy": "TND",
+    "code": "788",
+    "nominal": 1,
+    "rate": 3914.43,
+    "diff": -16.94,
+    "uz": "Tunis dinori",
+    "ru": "Тунисский динар",
+    "en": "Tunisian Dinar"
+   },
+   {
+    "ccy": "UAH",
+    "code": "980",
+    "nominal": 1,
+    "rate": 271.56,
+    "diff": -1.07,
+    "uz": "Ukraina grivnasi",
+    "ru": "Гривна",
+    "en": "Ukrainian Hryvnia"
+   },
+   {
+    "ccy": "UYU",
+    "code": "858",
+    "nominal": 1,
+    "rate": 297.45,
+    "diff": -0.3,
+    "uz": "Urugvay pesosi",
+    "ru": "Уругвайское песо",
+    "en": "Peso Uruguayo"
+   },
+   {
+    "ccy": "VES",
+    "code": "928",
+    "nominal": 1,
+    "rate": 12.96,
+    "diff": 0.0,
+    "uz": "Venesuela bolivari",
+    "ru": "Венесуэльский боливар",
+    "en": "Bolívar"
+   },
+   {
+    "ccy": "VND",
+    "code": "704",
+    "nominal": 10,
+    "rate": 4.74,
+    "diff": 0.0,
+    "uz": "Vetnam dongi",
+    "ru": "Донг",
+    "en": "Dong"
+   },
+   {
+    "ccy": "XDR",
+    "code": "960",
+    "nominal": 1,
+    "rate": 16340.64,
+    "diff": 7.46,
+    "uz": "SDR",
+    "ru": "СДР",
+    "en": "SDR"
+   },
+   {
+    "ccy": "YER",
+    "code": "886",
+    "nominal": 1,
+    "rate": 52.05,
+    "diff": 0.01,
+    "uz": "Yaman riali",
+    "ru": "Йеменский риал",
+    "en": "Yemeni Rial"
+   },
+   {
+    "ccy": "ZAR",
+    "code": "710",
+    "nominal": 1,
+    "rate": 686.2,
+    "diff": -1.67,
+    "uz": "Janubiy Afrika randi",
+    "ru": "Рэнд",
+    "en": "Rand"
+   }
+  ]
+ },
+ "updated": "31.12.2026 22:26",
+ "errors": {
+  "gold": "ValueError: oltin jadvali topilmadi"
+ }
+}
