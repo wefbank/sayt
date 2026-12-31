@@ -110,7 +110,7 @@ button,input,select{font:inherit;color:inherit}
 .num-f{font-variant-numeric:tabular-nums}
 
 /* ticker */
-.tick{background:#0B241F;border-bottom:1px solid var(--line);overflow:hidden;height:34px;display:flex;align-items:center;font-size:12px;position:relative}
+.tick{background:#0B241F;border-bottom:1px solid var(--line);overflow:hidden;height:34px;display:flex;align-items:center;font-size:12px;position:sticky;top:0;z-index:21}
 .tick:before,.tick:after{content:"";position:absolute;top:0;bottom:0;width:48px;z-index:2;pointer-events:none}
 .tick:before{left:0;background:linear-gradient(90deg,#0B241F,transparent)}
 .tick:after{right:0;background:linear-gradient(-90deg,#0B241F,transparent)}
@@ -123,7 +123,7 @@ button,input,select{font:inherit;color:inherit}
 @keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 
 /* header */
-.hdr{position:sticky;top:0;z-index:20;background:rgba(16,48,42,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.hdr{position:sticky;top:34px;z-index:20;background:rgba(16,48,42,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .hdr .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:20px}
 .logo img{height:32px;width:auto}
 .nav{display:flex;align-items:center;gap:26px;font-size:11.5px;font-weight:400;letter-spacing:.12em;text-transform:uppercase}
@@ -296,7 +296,8 @@ tr:last-child td{border-bottom:0}
  table{font-size:12.5px}
  .ti{padding:0 16px}
 }
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tick-track,.rot .w span,.dot{animation:none!important}.rot .w span:first-child{opacity:1}.reveal{opacity:1;transform:none;transition:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+html{scroll-padding-top:110px}
 
 /* --- moliya sahifasi --- */
 .nav a[aria-current=page]{color:var(--gold)}
@@ -438,6 +439,7 @@ function render(D){
   el('gold-date').textContent=D.gold?D.gold.date:'';}
  // aksiyalar: sohalar bo'yicha, banklar birinchi
  if(el('st-body')&&st.length){
+  st.forEach(function(x){if(!x.s||!T.sec[x.s])x.s='other';});
   var secs=[];st.forEach(function(x){if(secs.indexOf(x.s)<0)secs.push(x.s);});
   var curS='bank',qs=el('st-q');
   if(secs.indexOf('bank')<0)curS='all';
