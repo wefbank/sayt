@@ -1,8 +1,17 @@
 {
- "checked": "01.01.2027 03:05",
+ "checked": "01.01.2027 03:56",
  "ok": true,
  "problems": [],
  "warnings": [
-  "manba xatolari: {\"stocks\": \"HTTPError: HTTP Error 502: Bad Gateway\"}"
+  "aksiyalar: yangi kompaniya qo'shildi: IQMK «O'zIQMK» AJ",
+  "aksiyalar: yangi kompaniya qo'shildi: ARST «ARIA SUG'URTA TASHKILOTI» AJ",
+  "aksiyalar: yangi kompaniya qo'shildi: INFB «InFinBank» AJ",
+  "aksiyalar: yangi kompaniya qo'shildi: INFBP «InFinBank» AJ",
+  "aksiyalar: yangi kompaniya qo'shildi: TGBK «Tenge Bank» ATB",
+  "aksiyalar: yangi kompaniya qo'shildi: CLIK «CLICK» AJ",
+  "aksiyalar: yangi kompaniya qo'shildi: RLSG «REGAL STAY GRAND» AJ",
+  "aksiyalar: yangi kompaniya qo'shildi: PLTG «PLUM TECHNOLOGIES» AJ",
+  "aksiyalar: yangi kompaniya qo'shildi: DRBK «Davr-bank» XATB",
+  "aksiyalar: yangi kompaniya qo'shildi: UTGR «UZTEX GROUP» AJ"
  ]
 }
