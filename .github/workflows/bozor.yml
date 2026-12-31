@@ -20,21 +20,33 @@ concurrency:
 jobs:
   yangilash:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Ma'lumotlarni olish
+      - name: Ma'lumotlarni olish (MB, oltin, aksiyalar, banklar)
         env:
           SAVE_RAW: ${{ github.event.inputs.save_raw || '0' }}
         run: python scripts/fetch_markets.py
+      - name: Nazoratchi (sanalar va kurslarni tekshirish)
+        id: nazorat
+        continue-on-error: true
+        run: python scripts/nazorat.py
       - name: Saqlash
+        if: always()
         run: |
           git config user.name "wefb-bot"
           git config user.email "wefbank@gmail.com"
           git add data
           if git diff --cached --quiet; then echo "O'zgarish yo'q"; exit 0; fi
           git commit -m "Bozor ma'lumotlari yangilandi"
+          git pull --rebase -q || true
           git push
+      - name: Nazoratchi ogohlantirishi
+        if: steps.nazorat.outcome == 'failure'
+        run: |
+          echo "Nazoratchi muammo topdi — data/health.json ga qarang"
+          cat data/health.json
+          exit 1
