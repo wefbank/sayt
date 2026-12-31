@@ -32,9 +32,12 @@ def get(url, timeout=40):
 
 
 def num(s):
-    s = s.replace("\xa0", " ").replace(" ", "").replace(",", "")
+    m = re.search(r"\d[\d\s\u00a0]*(?:[.,]\d+)?", s or "")
+    if not m:
+        return None
+    t = re.sub(r"[\s\u00a0]", "", m.group(0)).replace(",", ".")
     try:
-        return float(s)
+        return float(t)
     except ValueError:
         return None
 
@@ -79,16 +82,45 @@ def fetch_gold():
         vals = [v for v in vals if v]
         if len(vals) >= 2:
             items.append({"g": int(m.group(1)), "sale": vals[0], "buy": vals[1]})
-    dm = re.search(r"(\d{2}\.\d{2}\.\d{4})", strip_tags(page))
+    tpos = page.find("<table")
+    dates = re.findall(r"(\d{2}\.\d{2}\.\d{4})", page[:tpos] if tpos > 0 else page)
     if not items:
         raise ValueError("oltin jadvali topilmadi")
-    return {"date": dm.group(1) if dm else "", "source": "cbu.uz", "items": items}
+    return {"date": dates[-1] if dates else "", "source": "cbu.uz", "items": items}
 
 
 def fetch_stocks():
     page = get("https://uzse.uz/")
     save_raw("uzse_home.html", page)
-    return None  # tuzilma o'rganilgandan keyin to'ldiriladi
+    today = datetime.now(TZ).date()
+    seen, items, last_date = set(), [], None
+    for block in page.split('class="ticker-item"')[1:]:
+        tm = re.search(r'class="ticker-short">\s*([A-Z0-9]+)\s*<', block)
+        if not tm or tm.group(1) in seen:
+            continue
+        title = re.search(r'<a [^>]*href="(/isu_infos/STK\?isu_cd=[A-Z0-9]+)"[^>]*>(.*?)</a>', block, flags=re.S)
+        dm = re.search(r'datetime-value">\s*(\d{2}\.\d{2}\.\d{4})', block)
+        cur = re.search(r'price-current.*?price-value">\s*([\d\s\u00a0.,]+)', block, flags=re.S)
+        if not (dm and cur):
+            continue
+        d = datetime.strptime(dm.group(1), "%d.%m.%Y").date()
+        if (today - d).days > 10:  # eskirgan bitimlar ko'rsatilmaydi
+            continue
+        price = num(cur.group(1))
+        if not price:
+            continue
+        name = ""
+        if title:
+            name = strip_tags(title.group(2))
+            name = re.sub(r"^[A-Z0-9]+\s*", "", name).strip("() ")
+            name = re.sub(r"\s+", " ", name.replace("<", "").replace(">", "")).strip()
+        seen.add(tm.group(1))
+        items.append({"t": tm.group(1), "n": name, "p": price, "c": None, "d": dm.group(1),
+                      "u": "https://uzse.uz" + title.group(1) if title else "https://uzse.uz"})
+        last_date = max(last_date or d, d)
+    if not items:
+        raise ValueError("aksiyalar topilmadi")
+    return {"date": last_date.strftime("%d.%m.%Y"), "source": "uzse.uz", "items": items[:20]}
 
 
 def save_raw(name, text):
