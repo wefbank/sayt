@@ -1,0 +1,40 @@
+name: Bozor ma'lumotlari
+
+on:
+  schedule:
+    - cron: "7 * * * *"
+  workflow_dispatch:
+    inputs:
+      save_raw:
+        description: "Manba sahifalarini ham saqlash (tekshiruv uchun)"
+        required: false
+        default: "0"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bozor
+  cancel-in-progress: false
+
+jobs:
+  yangilash:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Ma'lumotlarni olish
+        env:
+          SAVE_RAW: ${{ github.event.inputs.save_raw || '0' }}
+        run: python scripts/fetch_markets.py
+      - name: Saqlash
+        run: |
+          git config user.name "wefb-bot"
+          git config user.email "wefbank@gmail.com"
+          git add data
+          if git diff --cached --quiet; then echo "O'zgarish yo'q"; exit 0; fi
+          git commit -m "Bozor ma'lumotlari yangilandi"
+          git push
