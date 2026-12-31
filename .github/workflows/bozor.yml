@@ -2,7 +2,8 @@ name: Bozor ma'lumotlari
 
 on:
   schedule:
-    - cron: "7 * * * *"
+    - cron: "23 * * * *"
+    - cron: "53 * * * *"
   workflow_dispatch:
     inputs:
       save_raw:
