@@ -11,6 +11,8 @@ L = ns['L']
 
 X = {
  'uz': dict(
+  sec={"bank":"Banklar","ins":"Sug'urta","fin":"Moliya va investitsiyalar","energy":"Neft, gaz va energetika","metal":"Metallurgiya va kon sanoati","build":"Qurilish va materiallar","chem":"Kimyo va farmatsevtika","ind":"Mashinasozlik va sanoat","trans":"Transport va logistika","tel":"Telekom va IT","cons":"Savdo va xizmatlar","other":"Boshqa"},
+  allst="Barchasi", stsearch="Kompaniya yoki tiker…", stcount="Birjadagi aksiyalar", lastdeal="Oxirgi savdo", newco="Birjaga yangi qo'shildi", remco="Birjadan chiqarildi", nodeal="savdo bo'lmagan",
   fmh="Valyuta kurslari, oltin va aksiyalar narxi, banklar kurslarini taqqoslash va valyuta kalkulyatori — bir joyda.",
   banks="Banklar kurslari", banksp="Tijorat banklarining naqd valyuta ayirboshlash kurslari — har bir bankning rasmiy saytidan.",
   bank="Bank", bbuy="Sotib oladi", bsell="Sotadi", bestbuy="Eng yuqori sotib olish", bestsell="Eng arzon sotish",
@@ -34,6 +36,8 @@ X = {
   write="Taklif yuborish", subj="Hamkorlik taklifi",
   loading="Yuklanmoqda…", nodata="Ma'lumot vaqtincha mavjud emas"),
  'ru': dict(
+  sec={"bank":"Банки","ins":"Страхование","fin":"Финансы и инвестиции","energy":"Нефть, газ и энергетика","metal":"Металлургия и горнодобыча","build":"Строительство и материалы","chem":"Химия и фармацевтика","ind":"Машиностроение и промышленность","trans":"Транспорт и логистика","tel":"Телеком и IT","cons":"Торговля и услуги","other":"Прочие"},
+  allst="Все", stsearch="Компания или тикер…", stcount="Акций на бирже", lastdeal="Последняя сделка", newco="Новая на бирже", remco="Исключена с биржи", nodeal="сделок не было",
   fmh="Курсы валют, цены на золото и акции, сравнение курсов банков и валютный калькулятор — в одном месте.",
   banks="Курсы банков", banksp="Курсы обмена наличной валюты коммерческих банков — с официального сайта каждого банка.",
   bank="Банк", bbuy="Покупка", bsell="Продажа", bestbuy="Лучшая покупка", bestsell="Лучшая продажа",
@@ -57,6 +61,8 @@ X = {
   write="Отправить предложение", subj="Предложение о партнёрстве",
   loading="Загрузка…", nodata="Данные временно недоступны"),
  'en': dict(
+  sec={"bank":"Banks","ins":"Insurance","fin":"Finance & investment","energy":"Oil, gas & energy","metal":"Metals & mining","build":"Construction & materials","chem":"Chemicals & pharma","ind":"Machinery & industry","trans":"Transport & logistics","tel":"Telecom & IT","cons":"Retail & services","other":"Other"},
+  allst="All", stsearch="Company or ticker…", stcount="Stocks listed", lastdeal="Last trade", newco="Newly listed", remco="Delisted", nodeal="no trades",
   fmh="Exchange rates, gold and stock prices, bank rate comparison and a currency calculator — in one place.",
   banks="Bank rates", banksp="Cash exchange rates of commercial banks — from each bank's official website.",
   bank="Bank", bbuy="Buys", bsell="Sells", bestbuy="Best buy", bestsell="Best sell",
@@ -332,6 +338,19 @@ tr:last-child td{border-bottom:0}
 .banks td a:hover{color:var(--gold)}
 .best-v{color:var(--up)!important;font-weight:500}
 @media (max-width:640px){.hm{display:none}.best b{font-size:17px}.best div{padding:10px 12px}.ph .wrap{padding-top:40px;padding-bottom:34px}.mol{padding-top:30px}}
+
+/* aksiyalar */
+.chips{margin:0 0 12px}
+.chips button em{font-style:normal;color:var(--dim);margin-left:4px;font-size:11px}
+.chips button[aria-selected=true] em{color:#10302A}
+.stk tr.grp td{padding-top:18px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);border-bottom:1px solid var(--line2)}
+.stk tr.grp:first-child td{padding-top:6px}
+.stk tr.grp em{font-style:normal;color:var(--dim);margin-left:6px;letter-spacing:0}
+.stk td .n{color:var(--tx2)}
+.st-ev{margin:0 0 12px;font-size:12.5px;color:var(--tx2);display:grid;gap:4px}
+.st-ev b{color:var(--gold);font-weight:500}
+.stk th+th,.stk td+td{padding-left:12px}
+@media (max-width:640px){.stk td .n{display:block;font-size:12px;margin-top:2px;white-space:normal}.chips{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-bottom:4px}.chips::-webkit-scrollbar{display:none}.chips button{flex:0 0 auto}}
 """
 
 JS = r"""
@@ -365,8 +384,6 @@ function render(D){
  if(parts.length){var h=parts.join('');track.innerHTML=h+h;track.style.animationDuration=Math.max(40,parts.length*4)+'s';}else el('tick').style.display='none';
  // live card
  var lc='';[['USD',2],['EUR',2],['RUB',2],['GBP',2]].forEach(function(a){var c=by[a[0]];if(c)lc+='<div class="lc-row"><span>'+(c.nominal>1?c.nominal+' ':'1 ')+c.ccy+'</span><span><b class="num-f">'+fmt(c.rate)+'</b><small class="'+cls(c.diff)+' num-f">'+arrow(c.diff)+' '+fmt(Math.abs(c.diff))+'</small></span></div>';});
- var g10=gold.filter(function(g){return g.g===10;})[0];
- if(g10)lc+='<div class="lc-row"><span>'+T.gold10+'</span><span><b class="num-f">'+fmt(g10.sale,0)+'</b><small class="flat">'+T.sum+'</small></span></div>';
  if(el('lc-body'))el('lc-body').innerHTML=lc||'<p class="stocks-empty">'+T.nodata+'</p>';
  if(el('lc-date'))(function(){var p=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Tashkent',day:'2-digit',month:'2-digit',year:'numeric'}).formatToParts(new Date()),o={};p.forEach(function(x){o[x.type]=x.value;});el('lc-date').textContent=o.day+'.'+o.month+'.'+o.year;})();
  if(el('lc-eff'))el('lc-eff').textContent=D.currency&&D.currency.date?' · '+T.eff.replace('{d}',D.currency.date):'';
@@ -401,8 +418,29 @@ function render(D){
  // oltin
  if(el('gold-body')){el('gold-body').innerHTML=gold.length?gold.map(function(g){return '<tr><td>'+g.g+' g</td><td class="num-f">'+fmt(g.sale,0)+'</td><td class="num-f">'+fmt(g.buy,0)+'</td></tr>';}).join(''):'<tr><td colspan="3" class="n">'+T.nodata+'</td></tr>';
   el('gold-date').textContent=D.gold?D.gold.date:'';}
- // aksiyalar
- if(el('st-body')&&st.length){el('st-body').innerHTML=st.map(function(s){return '<tr><td><a href="'+(s.u||'https://uzse.uz')+'" target="_blank" rel="noopener"><span class="c">'+s.t+'</span> <span class="n">'+(s.n||'')+'</span></a></td><td class="num-f">'+fmt(s.p,s.p%1?2:0)+'</td><td class="num-f n">'+(s.d||'')+'</td></tr>';}).join('');el('st-wrap').style.display='';el('st-empty').style.display='none';el('st-date').textContent=D.stocks.date||'';}
+ // aksiyalar: sohalar bo'yicha, banklar birinchi
+ if(el('st-body')&&st.length){
+  var secs=[];st.forEach(function(x){if(secs.indexOf(x.s)<0)secs.push(x.s);});
+  var curS='bank',qs=el('st-q');
+  if(secs.indexOf('bank')<0)curS='all';
+  el('st-tabs').innerHTML=secs.filter(function(k){return k==='bank';}).map(function(k){return '<button type="button" data-s="'+k+'">'+T.sec[k]+' <em>'+st.filter(function(x){return x.s===k;}).length+'</em></button>';}).join('')+'<button type="button" data-s="all">'+T.allst+' <em>'+st.length+'</em></button>'+secs.filter(function(k){return k!=='bank';}).map(function(k){return '<button type="button" data-s="'+k+'">'+T.sec[k]+' <em>'+st.filter(function(x){return x.s===k;}).length+'</em></button>';}).join('');
+  var row=function(x){return '<tr><td><a href="'+x.u+'" target="_blank" rel="noopener"><span class="c">'+x.t+'</span> <span class="n">'+x.n+'</span></a></td><td class="num-f">'+(x.p!=null?fmt(x.p,x.p%1?2:0):'—')+'</td><td class="num-f '+(x.c!=null?cls(x.c):'flat')+'">'+(x.c!=null?arrow(x.c)+' '+fmt(Math.abs(x.c))+'%':'—')+'</td><td class="num-f n hm">'+(x.d||T.nodeal)+'</td></tr>';};
+  var drawS=function(){
+   [].forEach.call(el('st-tabs').children,function(b){b.setAttribute('aria-selected',b.getAttribute('data-s')===curS?'true':'false');});
+   var v=(qs&&qs.value||'').trim().toLowerCase(), h='';
+   var list=st.filter(function(x){return (curS==='all'||x.s===curS)&&(!v||(x.t+' '+x.n).toLowerCase().indexOf(v)>=0);});
+   if(curS==='all'||v){secs.forEach(function(k){var g=list.filter(function(x){return x.s===k;});if(g.length)h+='<tr class="grp"><td colspan="4">'+T.sec[k]+' <em>'+g.length+'</em></td></tr>'+g.map(row).join('');});}
+   else h=list.map(row).join('');
+   el('st-body').innerHTML=h||'<tr><td colspan="4" class="n">—</td></tr>';
+  };
+  el('st-tabs').onclick=function(ev){var b=ev.target.closest('button');if(b){curS=b.getAttribute('data-s');if(qs)qs.value='';drawS();}};
+  if(qs)qs.oninput=drawS;
+  drawS();
+  el('st-wrap').style.display='';el('st-empty').style.display='none';
+  el('st-date').textContent=D.stocks.date||'';el('st-count').textContent=D.stocks.count||st.length;
+  var evs=(D.stocks.events||[]).filter(function(e){var m=(e.d||'').match(/(\d{2})\.(\d{2})\.(\d{4})/);return m&&(Date.now()-Date.UTC(+m[3],+m[2]-1,+m[1]))<30*864e5;});
+  if(evs.length){el('st-ev').innerHTML=evs.slice(-3).reverse().map(function(e){return '<span>'+(e.e==='new'?T.newco:T.remco)+': <b>'+e.t+'</b> '+e.n+' · '+e.d.slice(0,10)+'</span>';}).join('');el('st-ev').hidden=false;}
+ }
  // banklar kurslari
  var bk=(D.banks&&D.banks.items)||[];
  if(D.banks&&D.banks.date){var bm=D.banks.date.match(/(\d{2})\.(\d{2})\.(\d{4})/);if(bm&&(Date.now()-Date.UTC(+bm[3],+bm[2]-1,+bm[1]))>3*864e5)bk=[];}
@@ -446,7 +484,7 @@ def page(code, kind='home'):
     dirs += f'<a class="dir new reveal" href="#hamkorlik"><svg viewBox="0 0 24 24" aria-hidden="true">{ICONS[5]}</svg><h3>{e(t["newdir"])}</h3><p>{e(t["newdirp"])}</p></a>'
     vals = ''.join(f'<div class="reveal"><h3>{e(a)}</h3><p>{e(b)}</p></div>' for a, b in t['vals'])
     rot = ''.join(f'<span>{e(w)}</span>' for w in t['rot'])
-    TJ = json.dumps({k: t[k] for k in ['cbu', 'gold', 'gold10', 'stocks', 'sum', 'nodata', 'eff', 'sumname', 'bestbuy', 'bestsell']}, ensure_ascii=False)
+    TJ = json.dumps({k: t[k] for k in ['cbu', 'gold', 'gold10', 'stocks', 'sum', 'nodata', 'eff', 'sumname', 'bestbuy', 'bestsell', 'sec', 'allst', 'newco', 'remco', 'nodeal', 'stcount']}, ensure_ascii=False)
     subj = html.escape(t['subj'])
     fut = e(t['future'])
     import re as _re
@@ -533,9 +571,12 @@ def page(code, kind='home'):
 <p class="stocks-empty" id="bk-empty">{e(t["banks_wait"])}</p>
 <table id="bk-wrap" style="display:none"><thead><tr><th>{e(t["bank"])}</th><th class="sort" data-k="1">{e(t["bbuy"])}</th><th class="sort" data-k="2">{e(t["bsell"])}</th><th class="hm">{e(t["bupd"])}</th></tr></thead><tbody id="bk-body"></tbody></table>
 </div>
-<div class="card reveal" id="aksiyalar"><h3>{e(t["stocks"])} <small>uzse.uz · <span id="st-date" class="num-f"></span></small></h3>
+<div class="card reveal stk" id="aksiyalar"><h3>{e(t["stocks"])} <small>uzse.uz · {e(t["stcount"])}: <span id="st-count" class="num-f">—</span> · <span id="st-date" class="num-f"></span></small></h3>
+<div class="tabs chips" id="st-tabs" role="tablist"></div>
+<input id="st-q" class="q" type="search" placeholder="{e(t["stsearch"])}" aria-label="{e(t["stsearch"])}">
+<p class="st-ev" id="st-ev" hidden></p>
 <p class="stocks-empty" id="st-empty">{e(t["stocks_wait"])}</p>
-<table id="st-wrap" style="display:none"><thead><tr><th>{e(t["co"])}</th><th>{e(t["price"])}</th><th>{e(t["date"])}</th></tr></thead><tbody id="st-body"></tbody></table>
+<table id="st-wrap" style="display:none"><thead><tr><th>{e(t["co"])}</th><th>{e(t["price"])}</th><th>{e(t["chg"])}</th><th class="hm">{e(t["lastdeal"])}</th></tr></thead><tbody id="st-body"></tbody></table>
 </div>
 <p class="fm-note">{e(t["note"])}</p>
 </div></section>
