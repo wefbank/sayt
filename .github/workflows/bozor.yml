@@ -1,9 +1,11 @@
 name: Bozor ma'lumotlari
 
+# Har soatda: valyuta, oltin, aksiyalar, banklar kurslari va nazoratchi.
+# GitHub'ning jadvali (schedule) ba'zan ishga tushmaydi, shuning uchun har bir
+# ish tugagach ~55 daqiqa kutib, o'zini qayta ishga tushiradi (uzluksiz zanjir).
 on:
   schedule:
     - cron: "23 * * * *"
-    - cron: "53 * * * *"
   workflow_dispatch:
     inputs:
       save_raw:
@@ -13,6 +15,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: bozor
@@ -38,11 +41,9 @@ jobs:
       - name: Saqlash
         if: always()
         run: |
-          git config user.name "wefb-bot"
-          git config user.email "wefbank@gmail.com"
           git add data
           if git diff --cached --quiet; then echo "O'zgarish yo'q"; exit 0; fi
-          git commit -m "Bozor ma'lumotlari yangilandi"
+          git -c user.name=wefb-bot -c user.email=wefb-bot commit -q -m "Bozor ma'lumotlari yangilandi"
           git pull --rebase -q || true
           git push
       - name: Nazoratchi ogohlantirishi
@@ -51,3 +52,20 @@ jobs:
           echo "Nazoratchi muammo topdi — data/health.json ga qarang"
           cat data/health.json
           exit 1
+
+  navbat:
+    needs: yangilash
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - name: Keyingi soatni kutish
+        run: sleep 3300
+      - name: Keyingi ishni ishga tushirish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          n=$(gh run list --workflow bozor.yml --json databaseId,status --jq "[.[] | select((.status==\"queued\" or .status==\"in_progress\" or .status==\"waiting\" or .status==\"pending\") and .databaseId != ${{ github.run_id }})] | length")
+          if [ "$n" -gt 0 ]; then echo "Navbatda boshqa ish bor ($n) — yangisi kerak emas"; exit 0; fi
+          gh workflow run bozor.yml
