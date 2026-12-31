@@ -1,0 +1,36 @@
+name: Saytni qurish
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "manba/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sayt
+  cancel-in-progress: false
+
+jobs:
+  qurish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Sahifalarni qurish (3 til, bosh sahifa va Moliya markazi)
+        run: python manba/qurish.py
+      - name: Saqlash
+        run: |
+          git config user.name "wefb-bot"
+          git config user.email "wefbank@gmail.com"
+          git add index.html ru en moliya sitemap.xml robots.txt
+          if git diff --cached --quiet; then echo "O'zgarish yo'q"; exit 0; fi
+          git commit -m "Sayt qayta qurildi"
+          git pull --rebase -q || true
+          git push
