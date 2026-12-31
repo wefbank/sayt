@@ -1,0 +1,192 @@
+{
+ "home": {
+  "status": 200,
+  "len": 320477
+ },
+ "p00.html": {
+  "url": "https://uzse.uz/abouts/listing_info/",
+  "status": 200,
+  "len": 252890,
+  "err": null
+ },
+ "p01.html": {
+  "url": "https://uzse.uz/assets/trade_results-e115e2849dc34d5e62a5f80f5b683045de21bb5abf5fef46a158804d5e48a8a0.css",
+  "status": 200,
+  "len": 19811,
+  "err": null
+ },
+ "p02.html": {
+  "url": "https://uzse.uz/boards/news/list/",
+  "status": 200,
+  "len": 331868,
+  "err": null
+ },
+ "p03.html": {
+  "url": "https://uzse.uz/boards/notice/list",
+  "status": 200,
+  "len": 336900,
+  "err": null
+ },
+ "p04.html": {
+  "url": "https://uzse.uz/boards/notice/list/",
+  "status": 200,
+  "len": 336900,
+  "err": null
+ },
+ "p05.html": {
+  "url": "https://uzse.uz/boards/publications/list/",
+  "status": 200,
+  "len": 339068,
+  "err": null
+ },
+ "p06.html": {
+  "url": "https://uzse.uz/boards/results/list/",
+  "status": 200,
+  "len": 325308,
+  "err": null
+ },
+ "p07.html": {
+  "url": "https://uzse.uz/corporate/documents/securities_issue",
+  "status": 200,
+  "len": 256864,
+  "err": null
+ },
+ "p08.html": {
+  "url": "https://uzse.uz/interactive_services/stockholder_disclosure",
+  "status": 200,
+  "len": 263296,
+  "err": null
+ },
+ "p09.html": {
+  "url": "https://uzse.uz/issuers",
+  "status": 200,
+  "len": 235473,
+  "err": null
+ },
+ "p10.html": {
+  "url": "https://uzse.uz/isu_infos",
+  "status": 200,
+  "len": 427188,
+  "err": null
+ },
+ "p11.html": {
+  "url": "https://uzse.uz/isu_infos/",
+  "status": 200,
+  "len": 427188,
+  "err": null
+ },
+ "p12.html": {
+  "url": "https://uzse.uz/isu_infos/BND/",
+  "status": 200,
+  "len": 302968,
+  "err": null
+ },
+ "p13.html": {
+  "url": "https://uzse.uz/isu_infos/STK/",
+  "status": 200,
+  "len": 302978,
+  "err": null
+ },
+ "p14.html": {
+  "url": "https://uzse.uz/isu_infos/UZ7012480008/detail",
+  "status": 200,
+  "len": 263286,
+  "err": null
+ },
+ "p15.html": {
+  "url": "https://uzse.uz/isu_infos/UZ7035630001/detail",
+  "status": 200,
+  "len": 283977,
+  "err": null
+ },
+ "p16.html": {
+  "url": "https://uzse.uz/isu_infos/UZ7056650011/detail",
+  "status": 200,
+  "len": 263942,
+  "err": null
+ },
+ "p17.html": {
+  "url": "https://uzse.uz/isu_infos/UZ7057850016/detail",
+  "status": 200,
+  "len": 263931,
+  "err": null
+ },
+ "p18.html": {
+  "url": "https://uzse.uz/isu_infos/UZ7058980010/detail",
+  "status": 200,
+  "len": 294455,
+  "err": null
+ },
+ "p19.html": {
+  "url": "https://uzse.uz/isu_infos/UZ7059540011/detail",
+  "status": 200,
+  "len": 263234,
+  "err": null
+ },
+ "p20.html": {
+  "url": "https://uzse.uz/isu_infos/top10_listing",
+  "status": 200,
+  "len": 281154,
+  "err": null
+ },
+ "p21.html": {
+  "url": "https://uzse.uz/markets/bonds",
+  "status": 200,
+  "len": 272969,
+  "err": null
+ },
+ "p22.html": {
+  "url": "https://uzse.uz/markets/derivatives",
+  "status": 200,
+  "len": 270535,
+  "err": null
+ },
+ "p23.html": {
+  "url": "https://uzse.uz/markets/etf",
+  "status": 200,
+  "len": 256531,
+  "err": null
+ },
+ "p24.html": {
+  "url": "https://uzse.uz/markets/stocks",
+  "status": 200,
+  "len": 269579,
+  "err": null
+ },
+ "p25.html": {
+  "url": "https://uzse.uz/isu_infos?locale=uz",
+  "status": 200,
+  "len": 427188,
+  "err": null
+ },
+ "p26.html": {
+  "url": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7047110000&locale=uz",
+  "status": 200,
+  "len": 303690,
+  "err": null
+ },
+ "p27.html": {
+  "url": "https://uzse.uz/trade_results?locale=uz",
+  "status": 200,
+  "len": 259508,
+  "err": null
+ },
+ "p28.html": {
+  "url": "https://uzse.uz/trade_results?mkt_id=STK&locale=uz",
+  "status": 200,
+  "len": 259609,
+  "err": null
+ },
+ "p29.html": {
+  "url": "https://uzse.uz/listing?locale=uz",
+  "status": null,
+  "len": 36,
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ },
+ "p30.html": {
+  "url": "https://uzse.uz/emitents?locale=uz",
+  "status": null,
+  "len": 36,
+  "err": "HTTPError: HTTP Error 404: Not Found"
+ }
+}

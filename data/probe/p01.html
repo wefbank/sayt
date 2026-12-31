@@ -1,0 +1,826 @@
+@charset "UTF-8";
+/* line 5, app/assets/stylesheets/trade_results.scss */
+.trade-results-page {
+  --navy: #000046;
+  --blue: #025FF4;
+  --blue-light: #277AFF;
+  --ink: #0B1030;
+  --muted: #5A6180;
+  --line: #E3E7F2;
+  --ice: #F5F8FE;
+  --ok: #1B8A4B;
+  --warn: #B26A00;
+  --off: #8A90A6;
+  --surface: #fff;
+  --thead: #F7F9FE;
+  --rowline: #EFF2F9;
+  --maxw: 1240px;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+  background: #fff;
+  color: var(--uz-ink);
+  -webkit-font-smoothing: antialiased;
+  font-size: 15px;
+  line-height: 1.65;
+  /* ---- sec-head ---- */
+  /* ---- filters ---- */
+  /* ---- таблица ---- */
+  /* datepicker popup */
+  /* ---- ночной режим ---- */
+}
+
+/* line 28, app/assets/stylesheets/trade_results.scss */
+.trade-results-page * {
+  box-sizing: border-box;
+}
+
+/* line 29, app/assets/stylesheets/trade_results.scss */
+.trade-results-page a {
+  color: var(--uz-blue);
+  text-decoration: none;
+  transition: color .18s;
+}
+
+/* line 30, app/assets/stylesheets/trade_results.scss */
+.trade-results-page a:hover {
+  color: var(--uz-blue-light);
+}
+
+/* line 31, app/assets/stylesheets/trade_results.scss */
+.trade-results-page :focus-visible {
+  outline: 2px solid var(--uz-blue-light);
+  outline-offset: 2px;
+}
+
+/* line 32, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .sr {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* line 34, app/assets/stylesheets/trade_results.scss */
+.trade-results-page main {
+  padding-top: 0;
+}
+
+/* line 36, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 38px;
+  padding: 0 18px;
+  border-radius: 100px;
+  font: inherit;
+  font-size: 13.5px;
+  font-weight: 600;
+  border: 1px solid var(--uz-line);
+  background: #fff;
+  color: var(--uz-navy);
+  cursor: pointer;
+  transition: .18s;
+}
+
+/* line 41, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .btn:hover {
+  border-color: #C6D6F8;
+  color: var(--uz-blue);
+}
+
+/* line 42, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .btn.primary {
+  background: var(--uz-blue);
+  border-color: transparent;
+  color: #fff;
+}
+
+/* line 43, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .btn.primary:hover {
+  background: var(--uz-blue-light);
+  color: #fff;
+}
+
+/* line 44, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .btn svg {
+  width: 15px;
+  height: 15px;
+}
+
+/* line 45, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .btn[disabled] {
+  opacity: .6;
+  cursor: default;
+}
+
+/* line 48, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .sec-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin: 0 0 18px;
+}
+
+/* line 49, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .period {
+  margin: 6px 0 0;
+  font-size: 13.5px;
+  color: var(--uz-muted);
+}
+
+/* line 50, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .period b {
+  color: var(--uz-ink);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+/* line 51, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .sec-act {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* line 52, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .exp-status {
+  font-size: 13px;
+  color: var(--uz-muted);
+}
+
+/* line 55, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+/* line 58, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid var(--uz-line);
+  border-radius: 100px;
+  background: #fff;
+  padding: 0 16px;
+  height: 44px;
+  flex: 1 1 280px;
+  min-width: 0;
+  transition: border-color .18s;
+}
+
+/* line 62, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .search:focus-within {
+  border-color: var(--uz-blue);
+}
+
+/* line 63, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .search svg {
+  width: 17px;
+  height: 17px;
+  flex: none;
+  color: var(--uz-muted);
+}
+
+/* line 64, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .search input {
+  border: 0;
+  outline: 0;
+  font: inherit;
+  font-size: 14px;
+  width: 100%;
+  min-width: 0;
+  background: transparent;
+  color: var(--uz-ink);
+}
+
+/* line 65, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .sel {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* line 66, app/assets/stylesheets/trade_results.scss */
+.trade-results-page select {
+  height: 44px;
+  border: 1px solid var(--uz-line);
+  border-radius: 100px;
+  padding: 0 34px 0 16px;
+  appearance: none;
+  -webkit-appearance: none;
+  font: inherit;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--uz-navy);
+  cursor: pointer;
+  background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%235A6180' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 14px center;
+}
+
+/* line 72, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .dates {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* line 73, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .dash {
+  color: var(--uz-muted);
+}
+
+/* line 74, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .date {
+  position: relative;
+}
+
+/* line 75, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .date input {
+  height: 44px;
+  border: 1px solid var(--uz-line);
+  border-radius: 100px;
+  padding: 0 16px;
+  font: inherit;
+  font-size: 14px;
+  color: var(--uz-ink);
+  background: #fff;
+  outline: 0;
+  width: 132px;
+  font-variant-numeric: tabular-nums;
+  transition: border-color .18s;
+}
+
+/* line 80, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .date input:focus {
+  border-color: var(--uz-blue);
+}
+
+/* line 81, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .date__pick {
+  position: absolute;
+  right: 6px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 32px;
+  height: 32px;
+  border: 0;
+  border-radius: 100px;
+  background: transparent;
+  color: var(--uz-muted);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* line 86, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .date__pick svg {
+  width: 16px;
+  height: 16px;
+}
+
+/* line 87, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .date__pick:hover {
+  background: var(--uz-ice);
+  color: var(--uz-blue);
+}
+
+/* line 88, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .date__native {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* line 89, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .meta {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-left: auto;
+  font-size: 13px;
+  color: var(--uz-muted);
+  white-space: nowrap;
+}
+
+/* line 90, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .meta b {
+  color: var(--uz-ink);
+  font-weight: 600;
+}
+
+/* line 91, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .reset {
+  border: 0;
+  background: none;
+  padding: 0;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--uz-blue);
+  cursor: pointer;
+}
+
+/* line 92, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .reset:hover {
+  color: var(--uz-blue-light);
+}
+
+/* line 93, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .reset[hidden] {
+  display: none;
+}
+
+@media (max-width: 760px) {
+  /* line 94, app/assets/stylesheets/trade_results.scss */
+  .trade-results-page .meta {
+    margin-left: 0;
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
+/* line 97, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .tablewrap {
+  position: relative;
+  border: 1px solid var(--uz-line);
+  border-radius: 20px;
+  background: #fff;
+  overflow-x: auto;
+}
+
+/* line 98, app/assets/stylesheets/trade_results.scss */
+.trade-results-page table {
+  width: 100%;
+  min-width: 1040px;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 13px;
+  table-layout: fixed;
+}
+
+/* line 99, app/assets/stylesheets/trade_results.scss */
+.trade-results-page col.c-time {
+  width: 108px;
+}
+
+/* line 100, app/assets/stylesheets/trade_results.scss */
+.trade-results-page col.c-code {
+  width: 150px;
+}
+
+/* line 101, app/assets/stylesheets/trade_results.scss */
+.trade-results-page col.c-logo {
+  width: 56px;
+}
+
+/* line 102, app/assets/stylesheets/trade_results.scss */
+.trade-results-page col.c-iss {
+  width: 20%;
+}
+
+/* line 103, app/assets/stylesheets/trade_results.scss */
+.trade-results-page col.c-type {
+  width: 13%;
+}
+
+/* line 104, app/assets/stylesheets/trade_results.scss */
+.trade-results-page col.c-mkt {
+  width: 70px;
+}
+
+/* line 105, app/assets/stylesheets/trade_results.scss */
+.trade-results-page col.c-brd {
+  width: 90px;
+}
+
+/* line 106, app/assets/stylesheets/trade_results.scss */
+.trade-results-page col.c-num {
+  width: 10%;
+}
+
+/* line 107, app/assets/stylesheets/trade_results.scss */
+.trade-results-page col.c-vol {
+  width: 13%;
+}
+
+/* line 108, app/assets/stylesheets/trade_results.scss */
+.trade-results-page thead th {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: var(--thead);
+  color: var(--uz-navy);
+  text-align: center;
+  font-size: 10px;
+  letter-spacing: .03em;
+  text-transform: uppercase;
+  font-weight: 700;
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--uz-line);
+  line-height: 1.3;
+  height: 48px;
+  vertical-align: middle;
+  white-space: normal;
+  overflow-wrap: break-word;
+}
+
+/* line 114, app/assets/stylesheets/trade_results.scss */
+.trade-results-page tbody td {
+  padding: 10px;
+  border-bottom: 1px solid var(--rowline);
+  text-align: center;
+  vertical-align: middle;
+  line-height: 1.45;
+  font-variant-numeric: tabular-nums;
+}
+
+/* line 118, app/assets/stylesheets/trade_results.scss */
+.trade-results-page tbody tr {
+  transition: background .15s;
+}
+
+/* line 119, app/assets/stylesheets/trade_results.scss */
+.trade-results-page tbody tr:hover {
+  background: var(--uz-ice);
+}
+
+/* line 120, app/assets/stylesheets/trade_results.scss */
+.trade-results-page tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+/* line 121, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .t-d {
+  display: block;
+  font-weight: 600;
+  color: var(--uz-ink);
+}
+
+/* line 122, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .t-t {
+  display: block;
+  font-size: 11.5px;
+  color: var(--uz-muted);
+  font-weight: 600;
+}
+
+/* line 123, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .t-code b {
+  display: block;
+  color: var(--uz-navy);
+  font-weight: 700;
+}
+
+/* line 124, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .t-code b:hover {
+  color: var(--uz-blue);
+}
+
+/* line 125, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .t-code span {
+  display: block;
+  font-size: 10.5px;
+  color: var(--uz-muted);
+  font-weight: 600;
+  letter-spacing: .02em;
+}
+
+/* line 126, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .iss {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  text-align: left;
+}
+
+/* line 127, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .lg {
+  flex: none;
+  width: 26px;
+  height: 26px;
+  border-radius: 8px;
+  background: var(--uz-ice);
+  color: var(--uz-blue);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: .02em;
+}
+
+/* line 132, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .lg img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+/* line 133, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .t-logo {
+  text-align: center;
+}
+
+/* line 134, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .t-logo .lg {
+  margin: 0 auto;
+}
+
+/* line 135, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .t-iss a {
+  color: var(--uz-ink);
+  font-weight: 600;
+}
+
+/* line 136, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .t-iss a:hover {
+  color: var(--uz-blue);
+}
+
+/* line 137, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .mk {
+  display: inline-flex;
+  padding: 3px 9px;
+  border-radius: 100px;
+  background: rgba(2, 95, 244, 0.1);
+  color: var(--uz-blue);
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: .06em;
+}
+
+/* line 141, app/assets/stylesheets/trade_results.scss */
+.trade-results-page td.num {
+  font-weight: 600;
+  color: var(--uz-ink);
+}
+
+/* line 142, app/assets/stylesheets/trade_results.scss */
+.trade-results-page td.vol {
+  font-weight: 700;
+}
+
+/* line 143, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .cur {
+  display: inline-block;
+  margin-left: 4px;
+  font-size: 10px;
+  font-weight: 800;
+  color: var(--uz-muted);
+}
+
+/* line 145, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .empty {
+  border: 1px dashed var(--uz-line);
+  border-radius: 20px;
+  padding: 44px 24px;
+  text-align: center;
+  margin: 0;
+}
+
+/* line 148, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .empty[hidden] {
+  display: none;
+}
+
+/* line 149, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .empty svg {
+  width: 34px;
+  height: 34px;
+  color: var(--uz-off);
+  margin-bottom: 10px;
+}
+
+/* line 150, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .empty__t {
+  font-size: 16px;
+  color: var(--uz-navy);
+  font-weight: 700;
+  margin: 0;
+}
+
+/* line 151, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .empty__h {
+  font-size: 13.5px;
+  color: var(--uz-muted);
+  margin: 4px 0 0;
+}
+
+/* line 154, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .datepicker.dropdown-menu {
+  border: 1px solid var(--uz-line);
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(11, 16, 48, 0.12);
+  padding: 8px;
+}
+
+/* line 157, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .datepicker thead tr th {
+  color: var(--uz-muted);
+  font-weight: 700;
+  font-size: 12px;
+  padding: 8px 4px;
+}
+
+/* line 158, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .datepicker tbody tr td.active.active, .trade-results-page .datepicker tbody tr td.active.active:hover {
+  background: var(--uz-blue);
+  color: #fff;
+}
+
+/* line 159, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .datepicker tbody tr td.day:hover {
+  background: var(--uz-ice);
+  color: var(--uz-navy);
+}
+
+/* line 160, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .datepicker .prev, .trade-results-page .datepicker .next {
+  color: var(--uz-navy);
+  padding: 6px 10px;
+  border-radius: 8px;
+}
+
+/* line 161, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .datepicker .prev:hover, .trade-results-page .datepicker .next:hover {
+  background: var(--uz-ice);
+  color: var(--uz-blue);
+}
+
+/* line 162, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .datepicker .datepicker-switch {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--uz-navy);
+}
+
+/* line 165, app/assets/stylesheets/trade_results.scss */
+html.night .trade-results-page {
+  --ink: #E9EDF9;
+  --muted: #9DA8CA;
+  --line: #222C58;
+  --ice: #111A3F;
+  --navy: #E9EDF9;
+  --surface: #0B1133;
+  --thead: #111A3F;
+  --rowline: #1A2350;
+  --off: #7F89AD;
+  background: #060A22;
+  color: #E9EDF9;
+}
+
+/* line 169, app/assets/stylesheets/trade_results.scss */
+html.night .trade-results-page a {
+  color: #5C93FF;
+}
+
+/* line 170, app/assets/stylesheets/trade_results.scss */
+html.night .trade-results-page a:hover {
+  color: #8FB4FF;
+}
+
+/* line 171, app/assets/stylesheets/trade_results.scss */
+html.night .trade-results-page .tablewrap {
+  background: #0B1133;
+}
+
+/* line 172, app/assets/stylesheets/trade_results.scss */
+html.night .trade-results-page .t-d, html.night .trade-results-page .t-code b, html.night .trade-results-page .t-iss a, html.night .trade-results-page td.num {
+  color: #E9EDF9;
+}
+
+/* line 173, app/assets/stylesheets/trade_results.scss */
+html.night .trade-results-page .lg {
+  background: #111A3F;
+  color: #8FB4FF;
+}
+
+/* line 174, app/assets/stylesheets/trade_results.scss */
+html.night .trade-results-page .lg img {
+  filter: none;
+}
+
+/* line 175, app/assets/stylesheets/trade_results.scss */
+html.night .trade-results-page .mk {
+  background: rgba(92, 147, 255, 0.16);
+  color: #8FB4FF;
+}
+
+/* line 176, app/assets/stylesheets/trade_results.scss */
+html.night .trade-results-page select, html.night .trade-results-page .date input {
+  background-color: #0B1133;
+  border-color: #222C58;
+  color: #E9EDF9;
+}
+
+/* line 177, app/assets/stylesheets/trade_results.scss */
+html.night .trade-results-page .date input:focus {
+  border-color: #5C93FF;
+}
+
+/* line 178, app/assets/stylesheets/trade_results.scss */
+html.night .trade-results-page .search {
+  background: #0B1133;
+  border-color: #222C58;
+}
+
+/* line 179, app/assets/stylesheets/trade_results.scss */
+html.night .trade-results-page .search:focus-within {
+  border-color: #5C93FF;
+}
+
+/* line 180, app/assets/stylesheets/trade_results.scss */
+html.night .trade-results-page .search input {
+  color: #E9EDF9;
+}
+
+/* line 181, app/assets/stylesheets/trade_results.scss */
+html.night .trade-results-page .empty {
+  border-color: #222C58;
+}
+
+@media (max-width: 620px) {
+  /* line 185, app/assets/stylesheets/trade_results.scss */
+  .trade-results-page .sec-head {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  /* line 186, app/assets/stylesheets/trade_results.scss */
+  .trade-results-page .dates {
+    flex-wrap: wrap;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  /* line 188, app/assets/stylesheets/trade_results.scss */
+  .trade-results-page * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+/* trade-results-mobile */
+/* line 192, app/assets/stylesheets/trade_results.scss */
+.trade-results-page,
+.trade-results-page .trades {
+  min-width: 0;
+  max-width: 100%;
+}
+
+/* line 194, app/assets/stylesheets/trade_results.scss */
+.trade-results-page .tablewrap {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+@media (max-width: 720px) {
+  /* line 201, app/assets/stylesheets/trade_results.scss */
+  .trade-results-page table#tbl {
+    width: auto;
+    min-width: 100%;
+    table-layout: auto;
+  }
+  /* line 202, app/assets/stylesheets/trade_results.scss */
+  .trade-results-page table#tbl col {
+    width: auto !important;
+  }
+  /* line 203, app/assets/stylesheets/trade_results.scss */
+  .trade-results-page table#tbl col.c-logo,
+.trade-results-page table#tbl col.c-type {
+    display: none;
+  }
+  /* line 205, app/assets/stylesheets/trade_results.scss */
+  .trade-results-page table#tbl th:nth-child(3),
+.trade-results-page table#tbl td:nth-child(3),
+.trade-results-page table#tbl th:nth-child(5),
+.trade-results-page table#tbl td:nth-child(5) {
+    display: none;
+  }
+  /* line 209, app/assets/stylesheets/trade_results.scss */
+  .trade-results-page table#tbl th,
+.trade-results-page table#tbl td {
+    padding-left: 6px;
+    padding-right: 6px;
+    white-space: nowrap;
+  }
+  /* line 211, app/assets/stylesheets/trade_results.scss */
+  .trade-results-page table#tbl td.t-iss {
+    white-space: normal;
+    word-break: break-word;
+    min-width: 140px;
+  }
+}
