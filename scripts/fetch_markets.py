@@ -22,6 +22,7 @@ RAW = os.path.join(ROOT, "data", "raw")
 TZ = timezone(timedelta(hours=5))
 UA = "Mozilla/5.0 (compatible; wefb.uz bozor ma'lumotlari)"
 
+PRIORITY = ["UZTL", "HMKB", "UZMK", "AGMK", "AGMKP", "KVTS", "MCBA", "BRBN", "AGBA", "UZPN", "KSCM", "UZMT", "IPTB", "SQBN", "UNVB", "KFSK", "BIOK", "UZAL"]
 CCY_ORDER = ["USD", "EUR", "RUB", "GBP", "CNY", "KZT", "TRY", "AED", "JPY", "CHF", "KRW", "KGS", "TJS"]
 
 
@@ -120,6 +121,9 @@ def fetch_stocks():
         last_date = max(last_date or d, d)
     if not items:
         raise ValueError("aksiyalar topilmadi")
+    items = [i for i in items if i["p"] >= 1]  # 1 so'mdan arzon (texnik) narxlar ko'rsatilmaydi
+    pr = {t: n for n, t in enumerate(PRIORITY)}
+    items.sort(key=lambda i: pr.get(i["t"], 999))
     return {"date": last_date.strftime("%d.%m.%Y"), "source": "uzse.uz", "items": items[:20]}
 
 
