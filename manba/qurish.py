@@ -129,6 +129,9 @@ button,input,select{font:inherit;color:inherit}
 .hdr{position:sticky;top:34px;z-index:20;background:rgba(16,48,42,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .hdr .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:20px}
 .logo img{height:32px;width:auto}
+.logo{position:relative;display:inline-flex;line-height:0}
+.logo:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(110deg,transparent 44%,rgba(255,250,225,.95) 50%,transparent 56%) no-repeat;background-size:300% 100%;background-position:100% 0;-webkit-mask:url(/assets/wefb-logo.png) center/contain no-repeat;mask:url(/assets/wefb-logo.png) center/contain no-repeat;animation:logoNur 5.5s ease-in-out 1s infinite}
+@keyframes logoNur{0%{background-position:100% 0}32%,100%{background-position:0% 0}}
 .nav{display:flex;align-items:center;gap:26px;font-size:11.5px;font-weight:400;letter-spacing:.12em;text-transform:uppercase}
 .nav a{color:var(--tx2);transition:color .2s}
 .nav a:hover{color:var(--gold)}
