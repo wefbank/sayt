@@ -1,8 +1,8 @@
 {
- "checked": "02.01.2027 00:29",
+ "checked": "02.01.2027 01:29",
  "ok": true,
  "problems": [],
  "warnings": [
-  "manba xatolari: {\"banks\": {\"InFinBank\": \"URLError: <urlopen error [Errno -2] Name or service not known>\"}}"
+  "manba xatolari: {\"stocks_info\": [\"ro'yxat: URLError: <urlopen error timed out>\", \"lenta: URLError: <urlopen error timed out>\", \"birja sahifalari javob bermadi, keyingi soatda davom etadi\"]}"
  ]
 }
