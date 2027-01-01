@@ -745,11 +745,11 @@
    }
   ]
  },
- "updated": "01.01.2027 20:41",
+ "updated": "01.01.2027 21:38",
  "errors": {
   "stocks_info": [
-   "ro'yxat: URLError: <urlopen error timed out>",
-   "lenta: URLError: <urlopen error timed out>",
+   "ro'yxat: RemoteDisconnected: Remote end closed connection without response",
+   "lenta: HTTPError: HTTP Error 502: Bad Gateway",
    "birja sahifalari javob bermadi, keyingi soatda davom etadi"
   ]
  },
@@ -1570,7 +1570,7 @@
    {
     "n": "Milliy bank",
     "u": "https://nbu.uz/jismoniy-shaxslar-valyutalar-kursi",
-    "t": "01.01.2027 20:41",
+    "t": "01.01.2027 21:37",
     "r": {
      "USD": [
       12270.0,
@@ -1609,7 +1609,7 @@
    {
     "n": "Asia Alliance Bank",
     "u": "https://aab.uz/uz/",
-    "t": "01.01.2027 20:41",
+    "t": "01.01.2027 21:37",
     "r": {
      "USD": [
       12265.0,
@@ -1640,7 +1640,7 @@
    {
     "n": "Aloqabank",
     "u": "https://aloqabank.uz/uz/",
-    "t": "01.01.2027 20:41",
+    "t": "01.01.2027 21:37",
     "r": {
      "USD": [
       12250.0,
@@ -1671,7 +1671,7 @@
    {
     "n": "Davr Bank",
     "u": "https://abbdavr-bank.uz/uz/exchange-rate",
-    "t": "01.01.2027 20:41",
+    "t": "01.01.2027 21:37",
     "r": {
      "USD": [
       12250.0,
@@ -1694,7 +1694,7 @@
    {
     "n": "InFinBank",
     "u": "https://www.infinbank.com/uz/private/exchange-rates/",
-    "t": "01.01.2027 20:41",
+    "t": "01.01.2027 21:37",
     "r": {
      "USD": [
       12240.0,
@@ -1725,7 +1725,7 @@
    {
     "n": "Ipak Yo'li banki",
     "u": "https://ipakyulibank.uz/physical/valyuta-ayirboshlash",
-    "t": "01.01.2027 20:41",
+    "t": "01.01.2027 21:37",
     "r": {
      "USD": [
       12255.0,
@@ -1756,7 +1756,7 @@
    {
     "n": "Mikrokreditbank",
     "u": "https://mkbank.uz/uz/",
-    "t": "01.01.2027 20:41",
+    "t": "01.01.2027 21:37",
     "r": {
      "USD": [
       12245.0,
@@ -1783,7 +1783,7 @@
    {
     "n": "Octobank",
     "u": "https://octobank.uz/",
-    "t": "01.01.2027 20:41",
+    "t": "01.01.2027 21:37",
     "r": {
      "USD": [
       12240,
@@ -1814,7 +1814,7 @@
    {
     "n": "Orient Finans Bank",
     "u": "https://ofb.uz/",
-    "t": "01.01.2027 20:41",
+    "t": "01.01.2027 21:37",
     "r": {
      "USD": [
       12250.0,
@@ -1833,7 +1833,7 @@
    {
     "n": "Trastbank",
     "u": "https://trustbank.uz/uz/services/exchange-rates/",
-    "t": "01.01.2027 20:41",
+    "t": "01.01.2027 21:37",
     "r": {
      "USD": [
       12250.0,
@@ -1867,5 +1867,5 @@
    }
   ]
  },
- "changed": "01.01.2027 20:41"
+ "changed": "01.01.2027 21:38"
 }
