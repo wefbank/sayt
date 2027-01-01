@@ -745,7 +745,7 @@
    }
   ]
  },
- "updated": "01.01.2027 06:24",
+ "updated": "01.01.2027 07:21",
  "errors": {},
  "gold": {
   "date": "30.12.2026",
@@ -781,7 +781,7 @@
  "stocks": {
   "date": "30.12.2026",
   "source": "uzse.uz",
-  "listing_checked": "01.01.2027 06:23",
+  "listing_checked": "01.01.2027 07:19",
   "count": 77,
   "events": [],
   "items": [
@@ -1000,9 +1000,9 @@
     "n": "«ARIA SUG'URTA TASHKILOTI» AJ",
     "s": "ins",
     "cat": "Transit",
-    "p": null,
-    "c": null,
-    "d": "",
+    "p": 2886.84,
+    "c": 0.0,
+    "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7057440016"
    },
    {
@@ -1010,9 +1010,9 @@
     "n": "«INSON» ST AJ",
     "s": "ins",
     "cat": "Transit",
-    "p": null,
-    "c": null,
-    "d": "",
+    "p": 100.0,
+    "c": 0.0,
+    "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7057420018"
    },
    {
@@ -1111,7 +1111,7 @@
     "s": "energy",
     "cat": "Privatizatsiya",
     "p": 126000.0,
-    "c": null,
+    "c": -1.64,
     "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7042650000"
    },
@@ -1140,9 +1140,9 @@
     "n": "«O'zbekneftgaz» AJ",
     "s": "energy",
     "cat": "Transit",
-    "p": null,
-    "c": null,
-    "d": "",
+    "p": 500.0,
+    "c": 0.0,
+    "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7036270005"
    },
    {
@@ -1151,7 +1151,7 @@
     "s": "energy",
     "cat": "Transit",
     "p": 5177.99,
-    "c": null,
+    "c": -0.04,
     "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7036271003"
    },
@@ -1181,8 +1181,8 @@
     "s": "energy",
     "cat": "Privatizatsiya",
     "p": 34000.0,
-    "c": null,
-    "d": "28.12.2026",
+    "c": 0.0,
+    "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7023070004"
    },
    {
@@ -1211,7 +1211,7 @@
     "s": "metal",
     "cat": "Privatizatsiya",
     "p": 471200.0,
-    "c": null,
+    "c": -20.0,
     "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7011550009"
    },
@@ -1220,9 +1220,9 @@
     "n": "«93-MAXSUS TREST» AJ",
     "s": "build",
     "cat": "Privatizatsiya",
-    "p": null,
-    "c": null,
-    "d": "",
+    "p": 500.0,
+    "c": 0.0,
+    "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7012480008"
    },
    {
@@ -1241,7 +1241,7 @@
     "s": "build",
     "cat": "Privatizatsiya",
     "p": 10299.0,
-    "c": null,
+    "c": -0.97,
     "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7052610001"
    },
@@ -1291,7 +1291,7 @@
     "s": "build",
     "cat": "Privatizatsiya",
     "p": 50100.0,
-    "c": null,
+    "c": -17.87,
     "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7036730008"
    },
@@ -1301,7 +1301,7 @@
     "s": "build",
     "cat": "Privatizatsiya",
     "p": 9600.0,
-    "c": null,
+    "c": -20.0,
     "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7035630001"
    },
@@ -1330,9 +1330,9 @@
     "n": "«Farg'onaazot» AJ",
     "s": "chem",
     "cat": "Transit",
-    "p": null,
-    "c": null,
-    "d": "",
+    "p": 2530.0,
+    "c": 0.0,
+    "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7054350002"
    },
    {
@@ -1340,9 +1340,9 @@
     "n": "«O'Z-TONG HONG KOMPANI» AJQK",
     "s": "ind",
     "cat": "Privatizatsiya",
-    "p": null,
-    "c": null,
-    "d": "",
+    "p": 314.0,
+    "c": 0.0,
+    "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7044930004"
    },
    {
@@ -1351,8 +1351,8 @@
     "s": "ind",
     "cat": "Transit",
     "p": 70100.0,
-    "c": null,
-    "d": "29.12.2026",
+    "c": 0.0,
+    "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7042540003"
    },
    {
@@ -1360,9 +1360,9 @@
     "n": "«Urganchkormmash» AJ",
     "s": "ind",
     "cat": "Transit",
-    "p": null,
-    "c": null,
-    "d": "",
+    "p": 1300.0,
+    "c": 0.0,
+    "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7037160007"
    },
    {
@@ -1370,9 +1370,9 @@
     "n": "QK «Uz-SaeMyung Ko.» AJ",
     "s": "ind",
     "cat": "Privatizatsiya",
-    "p": null,
-    "c": null,
-    "d": "",
+    "p": 115000.0,
+    "c": 0.0,
+    "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7054910003"
    },
    {
@@ -1381,7 +1381,7 @@
     "s": "ind",
     "cat": "Transit",
     "p": 49000.0,
-    "c": null,
+    "c": 1.45,
     "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7003040001"
    },
@@ -1390,9 +1390,9 @@
     "n": "«UZTEX GROUP» AJ",
     "s": "ind",
     "cat": "Transit",
-    "p": null,
-    "c": null,
-    "d": "",
+    "p": 1000.0,
+    "c": 0.0,
+    "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7059540011"
    },
    {
@@ -1431,7 +1431,7 @@
     "s": "trans",
     "cat": "Privatizatsiya",
     "p": 62000.0,
-    "c": null,
+    "c": -11.43,
     "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7051840005"
    },
@@ -1451,7 +1451,7 @@
     "s": "trans",
     "cat": "Privatizatsiya",
     "p": 4309.57,
-    "c": null,
+    "c": -0.38,
     "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7051820007"
    },
@@ -1460,9 +1460,9 @@
     "n": "«CLICK» AJ",
     "s": "tel",
     "cat": "Transit",
-    "p": null,
-    "c": null,
-    "d": "",
+    "p": 1000.0,
+    "c": 0.0,
+    "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7058550011"
    },
    {
@@ -1480,9 +1480,9 @@
     "n": "«PLUM TECHNOLOGIES» AJ",
     "s": "tel",
     "cat": "Transit",
-    "p": null,
-    "c": null,
-    "d": "",
+    "p": 1000.0,
+    "c": 0.0,
+    "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7058490010"
    },
    {
@@ -1490,9 +1490,9 @@
     "n": "«SOLUTIONS LAB» AJ",
     "s": "tel",
     "cat": "Transit",
-    "p": null,
-    "c": null,
-    "d": "",
+    "p": 397000.0,
+    "c": 0.0,
+    "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7057740019"
    },
    {
@@ -1520,9 +1520,9 @@
     "n": "«REGAL STAY GRAND» AJ",
     "s": "cons",
     "cat": "Transit",
-    "p": null,
-    "c": null,
-    "d": "",
+    "p": 1000.0,
+    "c": 0.0,
+    "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7059260016"
    },
    {
@@ -1550,9 +1550,9 @@
     "n": "«O'zIQMK» AJ",
     "s": "other",
     "cat": "Transit",
-    "p": null,
-    "c": null,
-    "d": "",
+    "p": 1107.68,
+    "c": 0.0,
+    "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7056880014"
    }
   ]
@@ -1564,7 +1564,7 @@
    {
     "n": "Milliy bank",
     "u": "https://nbu.uz/jismoniy-shaxslar-valyutalar-kursi",
-    "t": "01.01.2027 06:24",
+    "t": "01.01.2027 07:21",
     "r": {
      "USD": [
       12270.0,
@@ -1603,7 +1603,7 @@
    {
     "n": "Asia Alliance Bank",
     "u": "https://aab.uz/uz/",
-    "t": "01.01.2027 06:24",
+    "t": "01.01.2027 07:21",
     "r": {
      "USD": [
       12265.0,
@@ -1634,7 +1634,7 @@
    {
     "n": "Aloqabank",
     "u": "https://aloqabank.uz/uz/",
-    "t": "01.01.2027 06:24",
+    "t": "01.01.2027 07:21",
     "r": {
      "USD": [
       12250.0,
@@ -1665,7 +1665,7 @@
    {
     "n": "Davr Bank",
     "u": "https://abbdavr-bank.uz/uz/exchange-rate",
-    "t": "01.01.2027 06:24",
+    "t": "01.01.2027 07:21",
     "r": {
      "USD": [
       12250.0,
@@ -1688,7 +1688,7 @@
    {
     "n": "InFinBank",
     "u": "https://www.infinbank.com/uz/private/exchange-rates/",
-    "t": "01.01.2027 06:24",
+    "t": "01.01.2027 07:21",
     "r": {
      "USD": [
       12240.0,
@@ -1719,7 +1719,7 @@
    {
     "n": "Ipak Yo'li banki",
     "u": "https://ipakyulibank.uz/physical/valyuta-ayirboshlash",
-    "t": "01.01.2027 06:24",
+    "t": "01.01.2027 07:21",
     "r": {
      "USD": [
       12255.0,
@@ -1750,7 +1750,7 @@
    {
     "n": "Mikrokreditbank",
     "u": "https://mkbank.uz/uz/",
-    "t": "01.01.2027 06:24",
+    "t": "01.01.2027 07:21",
     "r": {
      "USD": [
       12245.0,
@@ -1777,7 +1777,7 @@
    {
     "n": "Octobank",
     "u": "https://octobank.uz/",
-    "t": "01.01.2027 06:24",
+    "t": "01.01.2027 07:21",
     "r": {
      "USD": [
       12240,
@@ -1808,7 +1808,7 @@
    {
     "n": "Orient Finans Bank",
     "u": "https://ofb.uz/",
-    "t": "01.01.2027 06:24",
+    "t": "01.01.2027 07:21",
     "r": {
      "USD": [
       12250.0,
@@ -1827,7 +1827,7 @@
    {
     "n": "Trastbank",
     "u": "https://trustbank.uz/uz/services/exchange-rates/",
-    "t": "01.01.2027 06:24",
+    "t": "01.01.2027 07:21",
     "r": {
      "USD": [
       12250.0,
@@ -1861,5 +1861,5 @@
    }
   ]
  },
- "changed": "01.01.2027 06:24"
+ "changed": "01.01.2027 07:21"
 }
