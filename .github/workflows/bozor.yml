@@ -40,12 +40,20 @@ jobs:
         run: python scripts/nazorat.py
       - name: Saqlash
         if: always()
+        env:
+          GIT_AUTHOR_NAME: wefb-bot
+          GIT_AUTHOR_EMAIL: wefb-bot
+          GIT_COMMITTER_NAME: wefb-bot
+          GIT_COMMITTER_EMAIL: wefb-bot
         run: |
           git add data
           if git diff --cached --quiet; then echo "O'zgarish yo'q"; exit 0; fi
-          git -c user.name=wefb-bot -c user.email=wefb-bot commit -q -m "Bozor ma'lumotlari yangilandi"
-          git pull --rebase -q || true
-          git push
+          git commit -q -m "Bozor ma'lumotlari yangilandi"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -q -X theirs origin main && git push -q origin HEAD:main && exit 0
+            echo "Push urinish $i muvaffaqiyatsiz, qayta urinilmoqda"; git rebase --abort 2>/dev/null || true; sleep $((i*5))
+          done
+          exit 1
       - name: Nazoratchi ogohlantirishi
         if: steps.nazorat.outcome == 'failure'
         run: |
