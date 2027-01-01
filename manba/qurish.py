@@ -138,7 +138,7 @@ button,input,select{font:inherit;color:inherit}
 /* hero */
 .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
 .hero:before{content:"";position:absolute;inset:0;background:radial-gradient(60% 80% at 85% 10%,rgba(127,211,154,.05),transparent 60%),radial-gradient(50% 60% at 0% 100%,rgba(127,211,154,.05),transparent 60%);pointer-events:none}
-.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:48px;align-items:center;padding-top:76px;padding-bottom:80px}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:48px;align-items:center;padding-top:56px;padding-bottom:60px}
 .eyebrow{display:flex;align-items:center;gap:12px;margin:0 0 22px;font-size:11px;font-weight:500;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
 .eyebrow:before{content:"";width:28px;height:1px;background:var(--gold)}
 h1{margin:0;font:500 clamp(30px,3.6vw,46px)/1.12 var(--serif);color:#F6F0E2;letter-spacing:-.005em}
@@ -161,16 +161,16 @@ h1{margin:0;font:500 clamp(30px,3.6vw,46px)/1.12 var(--serif);color:#F6F0E2;lett
 .lc-f{margin-top:10px;font-size:11px;color:var(--dim)}
 
 /* sections */
-.sec{padding:84px 0;border-bottom:1px solid var(--line)}
+.sec{padding:58px 0;border-bottom:1px solid var(--line)}
 .sec.alt{background:var(--bg2)}
-.sec.slim{padding:56px 0}
-.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px 40px;margin-bottom:40px}
+.sec.slim{padding:44px 0}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:14px 40px;margin-bottom:28px}
 .kicker{display:block;margin:0 0 10px;font-size:10.5px;font-weight:500;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
 h2{margin:0;font:500 clamp(25px,2.5vw,32px)/1.15 var(--serif);color:#F6F0E2}
 .head p{margin:0;max-width:420px;font-size:13.5px;color:var(--mut)}
 
 .dirs{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
-.dir{background:var(--bg2);padding:28px 26px;transition:background .25s}
+.dir{background:var(--bg2);padding:22px 22px;transition:background .25s}
 .dir:hover{background:var(--bg3)}
 .dir svg{width:26px;height:26px;fill:none;stroke:var(--gold);stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;margin-bottom:18px;transition:transform .3s}
 .dir:hover svg{transform:translateY(-3px)}
@@ -230,11 +230,11 @@ tr:last-child td{border-bottom:0}
 /* partner */
 .partner{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:center;padding:34px 36px;border:1px solid var(--line2);background:var(--bg2)}
 .partner p{margin:8px 0 0;font-size:13.5px;color:var(--mut);max-width:560px}
-#hamkorlik{padding:44px 0}
+#hamkorlik{padding:38px 0}
 #hamkorlik .partner{padding:22px 28px;gap:24px}
 #hamkorlik h2{font-size:clamp(20px,1.9vw,24px)}
 #hamkorlik .partner p{margin-top:5px;font-size:13px}
-@media (max-width:760px){#hamkorlik{padding:32px 0}#hamkorlik .partner{padding:20px 18px;gap:16px}#hamkorlik .btn{justify-self:start}}
+@media (max-width:760px){#hamkorlik{padding:30px 0}#hamkorlik .partner{padding:20px 18px;gap:16px}#hamkorlik .btn{justify-self:start}}
 .btn{display:inline-flex;align-items:center;gap:10px;padding:12px 22px;background:var(--gold);color:#10302A;font-size:12px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;transition:background .2s}
 .btn:hover{background:var(--gold2)}
 
@@ -291,13 +291,13 @@ tr:last-child td{border-bottom:0}
  .wrap{padding:0 20px}
  .hdr .wrap{height:58px}
  .logo img{height:27px}
- .hero .wrap{padding-top:52px;padding-bottom:56px}
+ .hero .wrap{padding-top:36px;padding-bottom:42px}
  .eyebrow{font-size:10px;letter-spacing:.18em}
- .sec{padding:60px 0}
+ .sec{padding:42px 0}
  .dirs,.vals{grid-template-columns:1fr}
  .brand{grid-template-columns:1fr}
  .partner{grid-template-columns:1fr;padding:26px 22px}
- .head{margin-bottom:28px}
+ .head{margin-bottom:20px}
  td .n{display:none}
  .card{padding:18px 16px 14px}
  table{font-size:12.5px}
