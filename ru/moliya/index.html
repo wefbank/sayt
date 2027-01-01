@@ -64,6 +64,7 @@ button,input,select{font:inherit;color:inherit}
 .hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:48px;align-items:center;padding-top:56px;padding-bottom:60px}
 .eyebrow{display:flex;align-items:center;gap:12px;margin:0 0 22px;font-size:11px;font-weight:500;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
 .eyebrow:before{content:"";width:28px;height:1px;background:var(--gold)}
+.eyebrow.live{gap:0}.eyebrow.live:before{display:none}
 h1{margin:0;font:500 clamp(30px,3.6vw,46px)/1.12 var(--serif);color:#F6F0E2;letter-spacing:-.005em}
 .lead{margin:20px 0 0;max-width:540px;font-size:15px;line-height:1.75;color:var(--tx2)}
 .rot{margin:26px 0 0;display:flex;align-items:center;gap:10px;font-size:13px;color:var(--mut)}
@@ -314,7 +315,7 @@ html{scroll-padding-top:110px}
 </header>
 <main>
 <section class="ph"><div class="wrap">
-<p class="eyebrow"><span class="dot"></span>Сегодня · <span id="ph-date" class="num-f"></span></p>
+<p class="eyebrow live"><span class="dot"></span>Сегодня · <span id="ph-date" class="num-f"></span></p>
 <h1>Финансовый центр</h1>
 <p class="lead">Курсы валют, цены на золото и акции, сравнение курсов банков и валютный калькулятор — в одном месте.</p>
 <p class="ph-upd">Обновлено: <span id="fm-upd" class="num-f">—</span></p>
