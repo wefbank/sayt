@@ -243,6 +243,8 @@ tr:last-child td{border-bottom:0}
 .role{margin:6px 0 0;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
 
 .future{text-align:center}
+.sec.future{padding:36px 0}
+@media (max-width:640px){.sec.future{padding:30px 0}}
 .nw{display:block;white-space:nowrap;margin:0 0 6px}.nw .bn{letter-spacing:.01em}
 .sign{display:flex;flex-direction:column;align-items:center;gap:4px;margin:14px 0 0}
 .sign:before{content:"";width:36px;height:1px;background:var(--gold);margin-bottom:8px}
