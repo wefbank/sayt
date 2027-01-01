@@ -1,6 +1,8 @@
 {
- "checked": "01.01.2027 23:32",
+ "checked": "02.01.2027 00:29",
  "ok": true,
  "problems": [],
- "warnings": []
+ "warnings": [
+  "manba xatolari: {\"banks\": {\"InFinBank\": \"URLError: <urlopen error [Errno -2] Name or service not known>\"}}"
+ ]
 }
