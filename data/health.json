@@ -1,6 +1,8 @@
 {
- "checked": "01.01.2027 19:42",
+ "checked": "01.01.2027 20:41",
  "ok": true,
  "problems": [],
- "warnings": []
+ "warnings": [
+  "manba xatolari: {\"stocks_info\": [\"ro'yxat: URLError: <urlopen error timed out>\", \"lenta: URLError: <urlopen error timed out>\", \"birja sahifalari javob bermadi, keyingi soatda davom etadi\"]}"
+ ]
 }
