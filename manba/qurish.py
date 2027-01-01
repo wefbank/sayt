@@ -13,7 +13,7 @@ X = {
  'uz': dict(
   more="Hammasini ko'rsatish", less="Yig'ish",
   sec={"bank":"Banklar","ins":"Sug'urta","fin":"Moliya va investitsiyalar","energy":"Neft, gaz va energetika","metal":"Metallurgiya va kon sanoati","build":"Qurilish va materiallar","chem":"Kimyo va farmatsevtika","ind":"Mashinasozlik va sanoat","trans":"Transport va logistika","tel":"Telekom va IT","cons":"Savdo va xizmatlar","other":"Boshqa"},
-  allst="Barchasi", stsearch="Kompaniya yoki tiker…", stcount="Birjadagi aksiyalar", lastdeal="Oxirgi savdo", newco="Birjaga yangi qo'shildi", remco="Birjadan chiqarildi", nodeal="savdo bo'lmagan",
+  allst="Hammasi", stsearch="Kompaniya yoki tiker…", stcount="Birjadagi aksiyalar", lastdeal="Oxirgi savdo", newco="Birjaga yangi qo'shildi", remco="Birjadan chiqarildi", nodeal="savdo bo'lmagan",
   fmh="Valyuta kurslari, oltin va aksiyalar narxi, banklar kurslarini taqqoslash va valyuta kalkulyatori — bir joyda.",
   banks="Banklar kurslari", banksp="Tijorat banklarining naqd valyuta ayirboshlash kurslari — har bir bankning rasmiy saytidan.",
   bank="Bank", bbuy="Sotib oladi", bsell="Sotadi", bestbuy="Eng yuqori sotib olish", bestsell="Eng arzon sotish",
@@ -452,7 +452,8 @@ function render(D){
   var curS='bank',qs=el('st-q'),sOpen=false;
   el('st-more').onclick=function(){sOpen=!sOpen;drawS();if(!sOpen)el('aksiyalar').scrollIntoView({block:'start'});};
   if(secs.indexOf('bank')<0)curS='all';
-  el('st-tabs').innerHTML=secs.filter(function(k){return k==='bank';}).map(function(k){return '<button type="button" data-s="'+k+'">'+T.sec[k]+' <em>'+st.filter(function(x){return x.s===k;}).length+'</em></button>';}).join('')+'<button type="button" data-s="all">'+T.allst+' <em>'+st.length+'</em></button>'+secs.filter(function(k){return k!=='bank';}).map(function(k){return '<button type="button" data-s="'+k+'">'+T.sec[k]+' <em>'+st.filter(function(x){return x.s===k;}).length+'</em></button>';}).join('');
+  var ORD=['bank','ins','fin','energy','metal','build','chem','ind','trans','tel','cons','other'];secs.sort(function(a,b){var x=ORD.indexOf(a),y=ORD.indexOf(b);return (x<0?99:x)-(y<0?99:y);});
+  el('st-tabs').innerHTML=secs.map(function(k){return '<button type="button" data-s="'+k+'">'+T.sec[k]+' <em>'+st.filter(function(x){return x.s===k;}).length+'</em></button>';}).join('')+'<button type="button" data-s="all">'+T.allst+' <em>'+st.length+'</em></button>';
   var row=function(x){return '<tr><td><a href="'+x.u+'" target="_blank" rel="noopener"><span class="c">'+x.t+'</span> <span class="n">'+x.n+'</span></a></td><td class="num-f">'+(x.p!=null?fmt(x.p,x.p%1?2:0):'—')+'</td><td class="num-f '+(x.c!=null?cls(x.c):'flat')+'">'+(x.c!=null?arrow(x.c)+' '+fmt(Math.abs(x.c))+'%':'—')+'</td><td class="num-f n hm">'+(x.d||T.nodeal)+'</td></tr>';};
   var drawS=function(){
    [].forEach.call(el('st-tabs').children,function(b){b.setAttribute('aria-selected',b.getAttribute('data-s')===curS?'true':'false');});
