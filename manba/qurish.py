@@ -262,12 +262,12 @@ tr:last-child td{border-bottom:0}
 .future small{display:block;margin:14px auto 0;font-size:11.5px;color:var(--dim)}
 
 .ftr{background:#0B241F}
-.ftr .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;padding-top:34px;padding-bottom:34px}
+.ftr .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;padding-top:12px;padding-bottom:12px}
 .ftr img{height:17px;width:auto}
 .flogo{position:relative;display:inline-flex;line-height:0}
-.ftr .flogo img{height:54px}
+.ftr .flogo img{height:48px}
 .flogo:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(110deg,transparent 44%,rgba(255,250,225,.95) 50%,transparent 56%) no-repeat;background-size:300% 100%;background-position:100% 0;-webkit-mask:url(/assets/wefb-logo-orbit.png) center/contain no-repeat;mask:url(/assets/wefb-logo-orbit.png) center/contain no-repeat;animation:logoNur 5.5s ease-in-out 3.5s infinite}
-@media (max-width:640px){.ftr .flogo img{height:46px}}
+@media (max-width:640px){.ftr .flogo img{height:42px}}
 .ftr .mail{font-size:13px}
 .ftr .mail em{font-style:normal;color:var(--dim);margin-right:10px;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase}
 .ftr .mail a:hover{color:var(--gold)}
@@ -638,6 +638,7 @@ def page(code, kind='home'):
 <link rel="canonical" href="https://wefb.uz{t["path"]}{sfx}">
 {alts}<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="website"><meta property="og:site_name" content="WEFB">
 <meta property="og:title" content="{e(PT)}"><meta property="og:description" content="{e(PD)}">
