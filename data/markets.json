@@ -745,7 +745,7 @@
    }
   ]
  },
- "updated": "01.01.2027 03:56",
+ "updated": "01.01.2027 06:24",
  "errors": {},
  "gold": {
   "date": "30.12.2026",
@@ -781,70 +781,9 @@
  "stocks": {
   "date": "30.12.2026",
   "source": "uzse.uz",
-  "listing_checked": "01.01.2027 03:55",
+  "listing_checked": "01.01.2027 06:23",
   "count": 77,
-  "events": [
-   {
-    "d": "01.01.2027 03:55",
-    "e": "new",
-    "t": "IQMK",
-    "n": "«O'zIQMK» AJ"
-   },
-   {
-    "d": "01.01.2027 03:55",
-    "e": "new",
-    "t": "ARST",
-    "n": "«ARIA SUG'URTA TASHKILOTI» AJ"
-   },
-   {
-    "d": "01.01.2027 03:55",
-    "e": "new",
-    "t": "INFB",
-    "n": "«InFinBank» AJ"
-   },
-   {
-    "d": "01.01.2027 03:55",
-    "e": "new",
-    "t": "INFBP",
-    "n": "«InFinBank» AJ"
-   },
-   {
-    "d": "01.01.2027 03:55",
-    "e": "new",
-    "t": "TGBK",
-    "n": "«Tenge Bank» ATB"
-   },
-   {
-    "d": "01.01.2027 03:55",
-    "e": "new",
-    "t": "CLIK",
-    "n": "«CLICK» AJ"
-   },
-   {
-    "d": "01.01.2027 03:55",
-    "e": "new",
-    "t": "RLSG",
-    "n": "«REGAL STAY GRAND» AJ"
-   },
-   {
-    "d": "01.01.2027 03:55",
-    "e": "new",
-    "t": "PLTG",
-    "n": "«PLUM TECHNOLOGIES» AJ"
-   },
-   {
-    "d": "01.01.2027 03:55",
-    "e": "new",
-    "t": "DRBK",
-    "n": "«Davr-bank» XATB"
-   },
-   {
-    "d": "01.01.2027 03:55",
-    "e": "new",
-    "t": "UTGR",
-    "n": "«UZTEX GROUP» AJ"
-   }
-  ],
+  "events": [],
   "items": [
    {
     "t": "AGBA",
@@ -1052,7 +991,7 @@
     "s": "ins",
     "cat": "Standard",
     "p": 1175.0,
-    "c": null,
+    "c": -0.71,
     "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7045320007"
    },
@@ -1082,7 +1021,7 @@
     "s": "ins",
     "cat": "Standard",
     "p": 80.0,
-    "c": null,
+    "c": -3.5,
     "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7001100005"
    },
@@ -1092,7 +1031,7 @@
     "s": "ins",
     "cat": "Standard",
     "p": 0.01,
-    "c": null,
+    "c": 0.0,
     "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7028660007"
    },
@@ -1101,9 +1040,9 @@
     "n": "«O'zbekinvest» EISK AJ",
     "s": "ins",
     "cat": "Standard",
-    "p": null,
-    "c": null,
-    "d": "",
+    "p": 1000.0,
+    "c": 0.0,
+    "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7056920018"
    },
    {
@@ -1112,7 +1051,7 @@
     "s": "ins",
     "cat": "Standard",
     "p": 1466.01,
-    "c": null,
+    "c": 0.07,
     "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7057480012"
    },
@@ -1122,7 +1061,7 @@
     "s": "fin",
     "cat": "Standard",
     "p": 6240.0,
-    "c": null,
+    "c": -20.0,
     "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7011500004"
    },
@@ -1142,7 +1081,7 @@
     "s": "fin",
     "cat": "Privatizatsiya",
     "p": 59520.0,
-    "c": null,
+    "c": 20.0,
     "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7055630006"
    },
@@ -1162,7 +1101,7 @@
     "s": "energy",
     "cat": "Privatizatsiya",
     "p": 18398.0,
-    "c": null,
+    "c": 14.81,
     "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7045550009"
    },
@@ -1181,9 +1120,9 @@
     "n": "«O'zbekgeofizika» AJ",
     "s": "energy",
     "cat": "Standard",
-    "p": null,
-    "c": null,
-    "d": "",
+    "p": 286.0,
+    "c": 0.0,
+    "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7007880006"
    },
    {
@@ -1192,7 +1131,7 @@
     "s": "energy",
     "cat": "Standard",
     "p": 11497.99,
-    "c": null,
+    "c": 4.51,
     "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7052260005"
    },
@@ -1222,7 +1161,7 @@
     "s": "energy",
     "cat": "Privatizatsiya",
     "p": 8199.0,
-    "c": null,
+    "c": -5.65,
     "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7005950009"
    },
@@ -1292,7 +1231,7 @@
     "s": "build",
     "cat": "Standard",
     "p": 13100.0,
-    "c": null,
+    "c": 4.8,
     "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7028450003"
    },
@@ -1311,9 +1250,9 @@
     "n": "«Elektrqishloqqurilish» AJ",
     "s": "build",
     "cat": "Standard",
-    "p": null,
-    "c": null,
-    "d": "",
+    "p": 316000.0,
+    "c": 0.0,
+    "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7007130006"
    },
    {
@@ -1322,7 +1261,7 @@
     "s": "build",
     "cat": "Standard",
     "p": 3294.9,
-    "c": null,
+    "c": 2.14,
     "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7025770007"
    },
@@ -1332,7 +1271,7 @@
     "s": "build",
     "cat": "Standard",
     "p": 1249.0,
-    "c": null,
+    "c": -0.72,
     "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7029000005"
    },
@@ -1372,7 +1311,7 @@
     "s": "chem",
     "cat": "Standard",
     "p": 14550.0,
-    "c": null,
+    "c": 2.07,
     "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7025870005"
    },
@@ -1382,7 +1321,7 @@
     "s": "chem",
     "cat": "Standard",
     "p": 4044.0,
-    "c": null,
+    "c": -0.14,
     "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7054590003"
    },
@@ -1462,7 +1401,7 @@
     "s": "trans",
     "cat": "Standard",
     "p": 39000.0,
-    "c": null,
+    "c": 6.85,
     "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7005280001"
    },
@@ -1472,8 +1411,8 @@
     "s": "trans",
     "cat": "Privatizatsiya",
     "p": 24883.2,
-    "c": null,
-    "d": "21.01.2026",
+    "c": 0.0,
+    "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7032730002"
    },
    {
@@ -1482,8 +1421,8 @@
     "s": "trans",
     "cat": "Standard",
     "p": 400000.0,
-    "c": null,
-    "d": "29.12.2026",
+    "c": 0.0,
+    "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7051720009"
    },
    {
@@ -1502,7 +1441,7 @@
     "s": "trans",
     "cat": "Privatizatsiya",
     "p": 270.11,
-    "c": null,
+    "c": -0.33,
     "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7034730000"
    },
@@ -1532,7 +1471,7 @@
     "s": "tel",
     "cat": "Standard",
     "p": 22000.0,
-    "c": null,
+    "c": 2.34,
     "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7047110000"
    },
@@ -1562,7 +1501,7 @@
     "s": "cons",
     "cat": "Standard",
     "p": 4.37,
-    "c": null,
+    "c": 2.1,
     "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7038380000"
    },
@@ -1572,7 +1511,7 @@
     "s": "cons",
     "cat": "Standard",
     "p": 6860.96,
-    "c": null,
+    "c": 0.09,
     "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7023190000"
    },
@@ -1591,9 +1530,9 @@
     "n": "«JSM» AJ",
     "s": "other",
     "cat": "Privatizatsiya",
-    "p": null,
-    "c": null,
-    "d": "",
+    "p": 20000.0,
+    "c": 0.0,
+    "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7012450001"
    },
    {
@@ -1602,7 +1541,7 @@
     "s": "other",
     "cat": "Privatizatsiya",
     "p": 48158.0,
-    "c": null,
+    "c": 0.97,
     "d": "30.12.2026",
     "u": "https://uzse.uz/isu_infos/STK?isu_cd=UZ7035230000"
    },
@@ -1625,7 +1564,7 @@
    {
     "n": "Milliy bank",
     "u": "https://nbu.uz/jismoniy-shaxslar-valyutalar-kursi",
-    "t": "01.01.2027 03:56",
+    "t": "01.01.2027 06:24",
     "r": {
      "USD": [
       12270.0,
@@ -1664,7 +1603,7 @@
    {
     "n": "Asia Alliance Bank",
     "u": "https://aab.uz/uz/",
-    "t": "01.01.2027 03:56",
+    "t": "01.01.2027 06:24",
     "r": {
      "USD": [
       12265.0,
@@ -1695,7 +1634,7 @@
    {
     "n": "Aloqabank",
     "u": "https://aloqabank.uz/uz/",
-    "t": "01.01.2027 03:56",
+    "t": "01.01.2027 06:24",
     "r": {
      "USD": [
       12250.0,
@@ -1726,7 +1665,7 @@
    {
     "n": "Davr Bank",
     "u": "https://abbdavr-bank.uz/uz/exchange-rate",
-    "t": "01.01.2027 03:56",
+    "t": "01.01.2027 06:24",
     "r": {
      "USD": [
       12250.0,
@@ -1749,7 +1688,7 @@
    {
     "n": "InFinBank",
     "u": "https://www.infinbank.com/uz/private/exchange-rates/",
-    "t": "01.01.2027 03:56",
+    "t": "01.01.2027 06:24",
     "r": {
      "USD": [
       12240.0,
@@ -1780,7 +1719,7 @@
    {
     "n": "Ipak Yo'li banki",
     "u": "https://ipakyulibank.uz/physical/valyuta-ayirboshlash",
-    "t": "01.01.2027 03:56",
+    "t": "01.01.2027 06:24",
     "r": {
      "USD": [
       12255.0,
@@ -1811,7 +1750,7 @@
    {
     "n": "Mikrokreditbank",
     "u": "https://mkbank.uz/uz/",
-    "t": "01.01.2027 03:56",
+    "t": "01.01.2027 06:24",
     "r": {
      "USD": [
       12245.0,
@@ -1838,7 +1777,7 @@
    {
     "n": "Octobank",
     "u": "https://octobank.uz/",
-    "t": "01.01.2027 03:56",
+    "t": "01.01.2027 06:24",
     "r": {
      "USD": [
       12240,
@@ -1869,7 +1808,7 @@
    {
     "n": "Orient Finans Bank",
     "u": "https://ofb.uz/",
-    "t": "01.01.2027 03:56",
+    "t": "01.01.2027 06:24",
     "r": {
      "USD": [
       12250.0,
@@ -1888,7 +1827,7 @@
    {
     "n": "Trastbank",
     "u": "https://trustbank.uz/uz/services/exchange-rates/",
-    "t": "01.01.2027 03:56",
+    "t": "01.01.2027 06:24",
     "r": {
      "USD": [
       12250.0,
@@ -1922,5 +1861,5 @@
    }
   ]
  },
- "changed": "01.01.2027 03:56"
+ "changed": "01.01.2027 06:24"
 }

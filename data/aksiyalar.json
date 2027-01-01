@@ -170,7 +170,11 @@
    "cat": "Standard",
    "isin": "UZ7007880006",
    "ld": "28.09.2010",
-   "s": "energy"
+   "s": "energy",
+   "chk": "01.01.2027 06:23",
+   "p": 286.0,
+   "d": "30.12.2026",
+   "ch": 0.0
   },
   "UZAL": {
    "n": "«O'zagrolizing» AJ",
@@ -178,9 +182,10 @@
    "isin": "UZ7011500004",
    "ld": "04.03.2013",
    "s": "fin",
-   "ch": null,
+   "ch": -1560.0,
    "p": 6240.0,
-   "d": "30.12.2026"
+   "d": "30.12.2026",
+   "chk": "01.01.2027 06:23"
   },
   "BIOK": {
    "n": "«Biokimyo» AJ",
@@ -188,9 +193,10 @@
    "isin": "UZ7025870005",
    "ld": "21.06.2013",
    "s": "chem",
-   "ch": null,
+   "ch": 294.99,
    "p": 14550.0,
-   "d": "30.12.2026"
+   "d": "30.12.2026",
+   "chk": "01.01.2027 06:23"
   },
   "QZSM": {
    "n": "«Qizilqumsement» AJ",
@@ -198,9 +204,10 @@
    "isin": "UZ7029000005",
    "ld": "29.07.2013",
    "s": "build",
-   "ch": null,
+   "ch": -9.0,
    "p": 1249.0,
-   "d": "30.12.2026"
+   "d": "30.12.2026",
+   "chk": "01.01.2027 06:23"
   },
   "ALSM": {
    "n": "«ALSKOM SUG'URTA KOMPANIYASI» AJ",
@@ -208,9 +215,10 @@
    "isin": "UZ7045320007",
    "ld": "06.01.2014",
    "s": "ins",
-   "ch": null,
+   "ch": -8.45,
    "p": 1175.0,
-   "d": "30.12.2026"
+   "d": "30.12.2026",
+   "chk": "01.01.2027 06:23"
   },
   "CBSK": {
    "n": "«Chilonzor buyum savdo kompleksi» AJ",
@@ -218,9 +226,10 @@
    "isin": "UZ7038380000",
    "ld": "15.05.2014",
    "s": "cons",
-   "ch": null,
+   "ch": 0.09,
    "p": 4.37,
-   "d": "30.12.2026"
+   "d": "30.12.2026",
+   "chk": "01.01.2027 06:23"
   },
   "KASU": {
    "n": "«Kapital sug'urta» AJ",
@@ -228,9 +237,10 @@
    "isin": "UZ7028660007",
    "ld": "19.01.2015",
    "s": "ins",
-   "ch": null,
+   "ch": 0.0,
    "p": 0.01,
-   "d": "30.12.2026"
+   "d": "30.12.2026",
+   "chk": "01.01.2027 06:23"
   },
   "KVTS": {
    "n": "«Kvarts» AJ",
@@ -238,9 +248,10 @@
    "isin": "UZ7025770007",
    "ld": "04.12.2015",
    "s": "build",
-   "ch": null,
+   "ch": 68.9,
    "p": 3294.9,
-   "d": "30.12.2026"
+   "d": "30.12.2026",
+   "chk": "01.01.2027 06:23"
   },
   "UZIR": {
    "n": "«O'zbekko'mir» AJ",
@@ -248,9 +259,10 @@
    "isin": "UZ7052260005",
    "ld": "11.09.2017",
    "s": "energy",
-   "ch": null,
+   "ch": 495.99,
    "p": 11497.99,
-   "d": "30.12.2026"
+   "d": "30.12.2026",
+   "chk": "01.01.2027 06:23"
   },
   "UZTL": {
    "n": "«O'zbektelekom» AK",
@@ -258,9 +270,10 @@
    "isin": "UZ7047110000",
    "ld": "20.10.2017",
    "s": "tel",
-   "ch": null,
+   "ch": 503.0,
    "p": 22000.0,
-   "d": "30.12.2026"
+   "d": "30.12.2026",
+   "chk": "01.01.2027 06:23"
   },
   "DORI": {
    "n": "«DORI-DARMON» AK",
@@ -268,9 +281,10 @@
    "isin": "UZ7054590003",
    "ld": "12.06.2020",
    "s": "chem",
-   "ch": null,
+   "ch": -5.7,
    "p": 4044.0,
-   "d": "30.12.2026"
+   "d": "30.12.2026",
+   "chk": "01.01.2027 06:23"
   },
   "TMYS": {
    "n": "«TEMIRYO'L-SUG'URTA» AJ",
@@ -278,9 +292,10 @@
    "isin": "UZ7057480012",
    "ld": "07.04.2022",
    "s": "ins",
-   "ch": null,
+   "ch": 1.01,
    "p": 1466.01,
-   "d": "30.12.2026"
+   "d": "30.12.2026",
+   "chk": "01.01.2027 06:23"
   },
   "BECM": {
    "n": "«Bekobodsement» AJ",
@@ -288,9 +303,10 @@
    "isin": "UZ7028450003",
    "ld": "05.08.2022",
    "s": "build",
-   "ch": null,
+   "ch": 599.99,
    "p": 13100.0,
-   "d": "30.12.2026"
+   "d": "30.12.2026",
+   "chk": "01.01.2027 06:23"
   },
   "OHDN": {
    "n": "«Ohangaron don» AJ",
@@ -298,9 +314,10 @@
    "isin": "UZ7023190000",
    "ld": "08.08.2022",
    "s": "cons",
-   "ch": null,
+   "ch": 5.92,
    "p": 6860.96,
-   "d": "30.12.2026"
+   "d": "30.12.2026",
+   "chk": "01.01.2027 06:23"
   },
   "UPOS": {
    "n": "«O'zbekiston pochtasi» AJ",
@@ -308,9 +325,10 @@
    "isin": "UZ7005280001",
    "ld": "17.11.2022",
    "s": "trans",
-   "ch": null,
+   "ch": 2500.0,
    "p": 39000.0,
-   "d": "30.12.2026"
+   "d": "30.12.2026",
+   "chk": "01.01.2027 06:23"
   },
   "UTYK": {
    "n": "«O'ztemiryo'lkonteyner» AJ",
@@ -318,23 +336,32 @@
    "isin": "UZ7051720009",
    "ld": "22.12.2022",
    "s": "trans",
-   "ch": null,
+   "ch": 0.0,
    "p": 400000.0,
-   "d": "29.12.2026"
+   "d": "30.12.2026",
+   "chk": "01.01.2027 06:23"
   },
   "EQQU": {
    "n": "«Elektrqishloqqurilish» AJ",
    "cat": "Standard",
    "isin": "UZ7007130006",
    "ld": "27.02.2023",
-   "s": "build"
+   "s": "build",
+   "chk": "01.01.2027 06:23",
+   "p": 316000.0,
+   "d": "30.12.2026",
+   "ch": 0.0
   },
   "UZIN": {
    "n": "«O'zbekinvest» EISK AJ",
    "cat": "Standard",
    "isin": "UZ7056920018",
    "ld": "28.11.2023",
-   "s": "ins"
+   "s": "ins",
+   "chk": "01.01.2027 06:23",
+   "p": 1000.0,
+   "d": "30.12.2026",
+   "ch": 0.0
   },
   "KFSK": {
    "n": "«Kafolat sug'urta kompaniyasi» AJ",
@@ -342,9 +369,10 @@
    "isin": "UZ7001100005",
    "ld": "25.06.2026",
    "s": "ins",
-   "ch": null,
+   "ch": -2.9,
    "p": 80.0,
-   "d": "30.12.2026"
+   "d": "30.12.2026",
+   "chk": "01.01.2027 06:23"
   },
   "UZPN": {
    "n": "«O'zpartamponaj» AJ",
@@ -352,9 +380,10 @@
    "isin": "UZ7005950009",
    "ld": "03.06.2020",
    "s": "energy",
-   "ch": null,
+   "ch": -491.0,
    "p": 8199.0,
-   "d": "30.12.2026"
+   "d": "30.12.2026",
+   "chk": "01.01.2027 06:23"
   },
   "METQ": {
    "n": "«METQ» AJ",
@@ -362,9 +391,10 @@
    "isin": "UZ7035230000",
    "ld": "19.06.2020",
    "s": "other",
-   "ch": null,
+   "ch": 462.0,
    "p": 48158.0,
-   "d": "30.12.2026"
+   "d": "30.12.2026",
+   "chk": "01.01.2027 06:23"
   },
   "UPAT": {
    "n": "«O'zparavtotrans» AJ",
@@ -372,9 +402,10 @@
    "isin": "UZ7032730002",
    "ld": "25.08.2020",
    "s": "trans",
-   "ch": null,
+   "ch": 0.0,
    "p": 24883.2,
-   "d": "21.01.2026"
+   "d": "30.12.2026",
+   "chk": "01.01.2027 06:23"
   },
   "QATT": {
    "n": "«Qashqadaryo texnologik transport» AJ",
@@ -382,9 +413,10 @@
    "isin": "UZ7034730000",
    "ld": "09.09.2020",
    "s": "trans",
-   "ch": null,
+   "ch": -0.89,
    "p": 270.11,
-   "d": "30.12.2026"
+   "d": "30.12.2026",
+   "chk": "01.01.2027 06:23"
   },
   "UZML": {
    "n": "«UzMED-lizing» AJ ILK",
@@ -392,16 +424,21 @@
    "isin": "UZ7055630006",
    "ld": "13.01.2021",
    "s": "fin",
-   "ch": null,
+   "ch": 9920.0,
    "p": 59520.0,
-   "d": "30.12.2026"
+   "d": "30.12.2026",
+   "chk": "01.01.2027 06:23"
   },
   "JASM": {
    "n": "«JSM» AJ",
    "cat": "Privatizatsiya",
    "isin": "UZ7012450001",
    "ld": "05.12.2022",
-   "s": "other"
+   "s": "other",
+   "chk": "01.01.2027 06:23",
+   "p": 20000.0,
+   "d": "30.12.2026",
+   "ch": 0.0
   },
   "BNGP": {
    "n": "«Buxoroneftgazparmalash» AJ",
@@ -409,9 +446,10 @@
    "isin": "UZ7045550009",
    "ld": "09.10.2023",
    "s": "energy",
-   "ch": null,
+   "ch": 2373.0,
    "p": 18398.0,
-   "d": "30.12.2026"
+   "d": "30.12.2026",
+   "chk": "01.01.2027 06:23"
   },
   "ORGS": {
    "n": "«ORGRES» AJ",
@@ -743,464 +781,8 @@
    "s": "ind"
   }
  },
- "events": [
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "UZNF",
-   "n": "«UzMIJ» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "SQBN",
-   "n": "«O'zsanoatqurilishbank» ATB"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "AGBA",
-   "n": "«Agrobank» ATB"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "IPTB",
-   "n": "«Ipoteka-bank» ATIB"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "HMKB",
-   "n": "«Hamkorbank» ATB"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "IPKY",
-   "n": "AITB «Ipak Yo'li»"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "ALKB",
-   "n": "AT «Aloqabank»"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "TNBN",
-   "n": "«Turonbank» ATB"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "TRSB",
-   "n": "«Trastbank» XAB"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "UNVB",
-   "n": "ATB «Universal bank»"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "UZMK",
-   "n": "«O'zmetkombinat» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "AGMK",
-   "n": "«Olmaliq KMK» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "UTGA",
-   "n": "«O'ztransgaz» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "KSCM",
-   "n": "«Quvasoycement» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "UZGF",
-   "n": "«O'zbekgeofizika» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "UZAL",
-   "n": "«O'zagrolizing» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "BIOK",
-   "n": "«Biokimyo» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "QZSM",
-   "n": "«Qizilqumsement» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "ALSM",
-   "n": "«ALSKOM SUG'URTA KOMPANIYASI» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "CBSK",
-   "n": "«Chilonzor buyum savdo kompleksi» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "KASU",
-   "n": "«Kapital sug'urta» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "KVTS",
-   "n": "«Kvarts» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "UZIR",
-   "n": "«O'zbekko'mir» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "UZTL",
-   "n": "«O'zbektelekom» AK"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "DORI",
-   "n": "«DORI-DARMON» AK"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "TMYS",
-   "n": "«TEMIRYO'L-SUG'URTA» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "BECM",
-   "n": "«Bekobodsement» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "OHDN",
-   "n": "«Ohangaron don» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "UPOS",
-   "n": "«O'zbekiston pochtasi» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "UTYK",
-   "n": "«O'ztemiryo'lkonteyner» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "EQQU",
-   "n": "«Elektrqishloqqurilish» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "UZIN",
-   "n": "«O'zbekinvest» EISK AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "KFSK",
-   "n": "«Kafolat sug'urta kompaniyasi» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "UZPN",
-   "n": "«O'zpartamponaj» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "METQ",
-   "n": "«METQ» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "UPAT",
-   "n": "«O'zparavtotrans» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "QATT",
-   "n": "«Qashqadaryo texnologik transport» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "UZML",
-   "n": "«UzMED-lizing» AJ ILK"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "JASM",
-   "n": "«JSM» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "BNGP",
-   "n": "«Buxoroneftgazparmalash» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "ORGS",
-   "n": "«ORGRES» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "TGPG",
-   "n": "«Tashgiprogor» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "UVGT",
-   "n": "«O'ZVAGONTA'MIR» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "BTRL",
-   "n": "«Boshtransloyiha» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "PLST",
-   "n": "«Portlatishsanoat» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "YRFS",
-   "n": "«Yo'lreftrans» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "NGQS",
-   "n": "«Neft va gaz quduqlarini sinash» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "UTHK",
-   "n": "«O'Z-TONG HONG KOMPANI» AJQK"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "USMK",
-   "n": "QK «Uz-SaeMyung Ko.» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "TGMQ",
-   "n": "«TRANSGAZMAXSUSQURILISH» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "MXUS",
-   "n": "«93-MAXSUS TREST» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "BRBN",
-   "n": "«Biznesni rivojlantirish banki» ATB"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "KPBA",
-   "n": "«Kapitalbank» ATB"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "MCBA",
-   "n": "«Mikrokreditbank» ATB"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "GRBK",
-   "n": "«GARANT BANK» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "UQEQ",
-   "n": "«O'zQEQ» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "URGK",
-   "n": "«Urganchkormmash» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "ORFI",
-   "n": "«Orient Finans» XATB"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "ORFIP",
-   "n": "«Orient Finans» XATB"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "UZNG",
-   "n": "«O'zbekneftgaz» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "UZNGP",
-   "n": "«O'zbekneftgaz» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "UZMT",
-   "n": "«UzAuto Motors» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "SOLA",
-   "n": "«SOLUTIONS LAB» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "XKBK",
-   "n": "Xalq Banki"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "FRAZ",
-   "n": "«Farg'onaazot» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "INSN",
-   "n": "«INSON» ST AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "IQMK",
-   "n": "«O'zIQMK» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "ARST",
-   "n": "«ARIA SUG'URTA TASHKILOTI» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "INFB",
-   "n": "«InFinBank» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "INFBP",
-   "n": "«InFinBank» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "TGBK",
-   "n": "«Tenge Bank» ATB"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "CLIK",
-   "n": "«CLICK» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "RLSG",
-   "n": "«REGAL STAY GRAND» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "PLTG",
-   "n": "«PLUM TECHNOLOGIES» AJ"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "DRBK",
-   "n": "«Davr-bank» XATB"
-  },
-  {
-   "d": "01.01.2027 03:55",
-   "e": "new",
-   "t": "UTGR",
-   "n": "«UZTEX GROUP» AJ"
-  }
- ],
- "listing_checked": "01.01.2027 03:55",
- "updated": "01.01.2027 03:55"
+ "events": [],
+ "listing_checked": "01.01.2027 06:23",
+ "updated": "01.01.2027 06:23",
+ "events_v2": true
 }
