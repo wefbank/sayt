@@ -230,6 +230,11 @@ tr:last-child td{border-bottom:0}
 /* partner */
 .partner{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:center;padding:34px 36px;border:1px solid var(--line2);background:var(--bg2)}
 .partner p{margin:8px 0 0;font-size:13.5px;color:var(--mut);max-width:560px}
+#hamkorlik{padding:44px 0}
+#hamkorlik .partner{padding:22px 28px;gap:24px}
+#hamkorlik h2{font-size:clamp(20px,1.9vw,24px)}
+#hamkorlik .partner p{margin-top:5px;font-size:13px}
+@media (max-width:760px){#hamkorlik{padding:32px 0}#hamkorlik .partner{padding:20px 18px;gap:16px}#hamkorlik .btn{justify-self:start}}
 .btn{display:inline-flex;align-items:center;gap:10px;padding:12px 22px;background:var(--gold);color:#10302A;font-size:12px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;transition:background .2s}
 .btn:hover{background:var(--gold2)}
 
@@ -554,7 +559,7 @@ def page(code, kind='home'):
 </div></section>
 
 <section class="sec alt" id="hamkorlik"><div class="wrap">
-<div class="partner reveal"><div><span class="kicker">{e(t["nav"][4])}</span><h2>{e(t["partner"])}</h2><p>{e(t["partnerp"])}</p></div>
+<div class="partner reveal"><div><h2>{e(t["partner"])}</h2><p>{e(t["partnerp"])}</p></div>
 <a class="btn" href="mailto:info@wefb.uz?subject={subj}">{e(t["write"])} →</a></div>
 </div></section>
 
