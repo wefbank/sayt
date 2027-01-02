@@ -135,6 +135,7 @@ button,input,select{font:inherit;color:inherit}
 .nav{display:flex;align-items:center;gap:26px;font-size:11.5px;font-weight:400;letter-spacing:.12em;text-transform:uppercase}
 .nav a{color:var(--tx2);transition:color .2s}
 .nav a:hover{color:var(--gold)}
+.wid{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border:1px solid var(--line2);border-radius:999px;color:var(--gold)!important;white-space:nowrap}.wid:hover{border-color:var(--gold)}.wid svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.5}
 .lang{display:flex;gap:2px;padding-left:20px;border-left:1px solid var(--line)}
 .lng{position:relative}.lng summary{list-style:none;display:flex;align-items:center;gap:7px;cursor:pointer;padding:6px 8px;color:var(--gold);user-select:none}.lng summary::-webkit-details-marker{display:none}.lng summary svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.4}.lng summary i{width:6px;height:6px;border-right:1.2px solid currentColor;border-bottom:1.2px solid currentColor;transform:rotate(45deg);margin:-3px 0 0 2px;transition:transform .2s}.lng[open] summary i{transform:rotate(-135deg);margin-top:3px}.lng-m{position:absolute;right:0;top:calc(100% + 10px);min-width:170px;background:#143830;border:1px solid var(--line2);box-shadow:0 14px 34px rgba(0,0,0,.35);padding:6px 0;z-index:30;text-transform:none;letter-spacing:.02em}.lng-m a{display:flex;align-items:center;gap:12px;padding:10px 16px;color:var(--tx2);font-size:13.5px}.lng-m a b{font-weight:500;font-size:11px;letter-spacing:.12em;color:var(--dim);width:22px}.lng-m a:hover{background:rgba(255,255,255,.04);color:var(--gold)}.lng-m a[aria-current]{color:var(--gold)}.lng-m a[aria-current] b{color:var(--gold)}
 
@@ -290,6 +291,7 @@ tr:last-child td{border-bottom:0}
 @media (max-width:1020px){
  .burger{display:flex}
  .nav > a{display:none}
+ .nav > a.wid{display:inline-flex}
  .lang{border-left:0;padding-left:0}
  .hero .wrap{grid-template-columns:1fr;gap:36px}
  .fm{grid-template-columns:minmax(0,1fr)}
@@ -651,7 +653,7 @@ def page(code, kind='home'):
 <div class="tick" id="tick" aria-label="{e(t["fm"])}"><div class="tick-track" id="tick-track"><span class="ti">{e(t["loading"])}</span></div></div>
 <header class="hdr"><div class="wrap">
 <a class="logo" href="{t["path"]}" aria-label="{e(t["home"])}"><img src="/assets/wefb-logo.png" alt="WEFB" width="480" height="123"></a>
-<nav class="nav">{nav}<span class="lang">{langs}</span><button class="burger" id="burger" type="button" aria-label="{ {"uz":"Menyu","ru":"Меню","en":"Menu"}[code] }" aria-expanded="false" aria-controls="mnav"><i></i><i></i><i></i></button></nav>
+<nav class="nav">{nav}<span class="lang">{langs}</span><a class="wid" href="https://thehisobchi.uz/kabinet.html?qayt=wefb.uz" aria-label="{ {"uz":"Shaxsiy kabinet — WEFB ID","ru":"Личный кабинет — WEFB ID","en":"Personal account — WEFB ID"}[code] }"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.6"/><path d="M4.8 19.5c1.3-3.4 4-5.2 7.2-5.2s5.9 1.8 7.2 5.2"/></svg><span>WEFB ID</span></a><button class="burger" id="burger" type="button" aria-label="{ {"uz":"Menyu","ru":"Меню","en":"Menu"}[code] }" aria-expanded="false" aria-controls="mnav"><i></i><i></i><i></i></button></nav>
 </div>
 <div class="mnav" id="mnav" hidden><div class="wrap">{nav}</div></div>
 </header>
