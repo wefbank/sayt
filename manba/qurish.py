@@ -135,6 +135,7 @@ button,input,select{font:inherit;color:inherit}
 .nav{display:flex;align-items:center;gap:26px;font-size:11.5px;font-weight:400;letter-spacing:.12em;text-transform:uppercase}
 .nav a{color:var(--tx2);transition:color .2s}
 .nav a:hover{color:var(--gold)}
+.widw{position:relative;display:inline-flex;align-items:center}.wid[hidden]{display:none!important}.wid-a{width:40px;height:40px;border-radius:50%;border:0;padding:4px;background:transparent;cursor:pointer;display:grid;place-items:center;transition:background .15s}.wid-a:hover,.wid-a[aria-expanded=true]{background:rgba(231,177,72,.16)}.wid-a:focus-visible{outline:2px solid var(--gold);outline-offset:1px}.wid-r{display:inline-grid;place-items:center;border-radius:50%;overflow:hidden;color:#fff;font-family:var(--sans);font-weight:500;line-height:1;flex:none;box-shadow:0 0 0 1px rgba(231,177,72,.5);user-select:none}.wid-r img{width:100%;height:100%;object-fit:cover;display:block}.wid-m{position:absolute;right:0;top:calc(100% + 12px);width:280px;max-width:calc(100vw - 32px);background:#143830;border:1px solid var(--line2);box-shadow:0 14px 34px rgba(0,0,0,.35);padding:22px 20px 18px;z-index:40;text-align:center;text-transform:none;letter-spacing:.01em}.wid-m .wid-r{margin:0 auto 12px}.wid-m b{display:block;color:var(--tx);font-weight:500;font-size:15px}.wid-m .wid-e{display:block;color:var(--mut);font-size:13px;margin-top:3px;overflow-wrap:anywhere}.wid-m a{display:block;margin-top:18px;padding:10px;border:1px solid var(--gold);color:var(--gold)!important;font-size:13px;letter-spacing:.06em}.wid-m a:hover{background:rgba(231,177,72,.1)}.wid-m button{margin-top:8px;width:100%;padding:10px;background:none;border:1px solid var(--line2);color:var(--tx2);cursor:pointer;font:inherit;font-size:13px}.wid-m button:hover{border-color:var(--tx2)}
 .wid{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border:1px solid var(--line2);border-radius:999px;color:var(--gold)!important;white-space:nowrap}.wid:hover{border-color:var(--gold)}.wid svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.5}
 .lang{display:flex;gap:2px;padding-left:20px;border-left:1px solid var(--line)}
 .lng{position:relative}.lng summary{list-style:none;display:flex;align-items:center;gap:7px;cursor:pointer;padding:6px 8px;color:var(--gold);user-select:none}.lng summary::-webkit-details-marker{display:none}.lng summary svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.4}.lng summary i{width:6px;height:6px;border-right:1.2px solid currentColor;border-bottom:1.2px solid currentColor;transform:rotate(45deg);margin:-3px 0 0 2px;transition:transform .2s}.lng[open] summary i{transform:rotate(-135deg);margin-top:3px}.lng-m{position:absolute;right:0;top:calc(100% + 10px);min-width:170px;background:#143830;border:1px solid var(--line2);box-shadow:0 14px 34px rgba(0,0,0,.35);padding:6px 0;z-index:30;text-transform:none;letter-spacing:.02em}.lng-m a{display:flex;align-items:center;gap:12px;padding:10px 16px;color:var(--tx2);font-size:13.5px}.lng-m a b{font-weight:500;font-size:11px;letter-spacing:.12em;color:var(--dim);width:22px}.lng-m a:hover{background:rgba(255,255,255,.04);color:var(--gold)}.lng-m a[aria-current]{color:var(--gold)}.lng-m a[aria-current] b{color:var(--gold)}
@@ -508,6 +509,43 @@ function render(D){
 })();
 """
 
+# WEFB ID (02.01.2027, Bratan): kirgan odam sarlavhada «WEFB ID» yozuvi emas, dumaloq avatarini köradi (Google va THE HISOBCHI kabi).
+# Kabinetdan «wefb.uz ga qaytiş» bosilganda 2 daqiqalik bir martalik kod keladi (#wid=…), sayt uni faqat ism/rasm/poçtani köradigan belgiga almaştiradi.
+# Sichqonça olib borilganda — qisqa yozuv: WEFB ID, ism, poçta. Çiqiş — faqat şu saytdan (kabinetdagi «Qurilmalar»dan ham yopiladi).
+WID_YOZ = {
+    'uz': {'ar': 'Şaxsiy kabinet — WEFB ID', 'kab': 'Şaxsiy kabinet', 'chiq': 'Çiqiş'},
+    'ru': {'ar': 'Личный кабинет — WEFB ID', 'kab': 'Личный кабинет', 'chiq': 'Выйти'},
+    'en': {'ar': 'Personal account — WEFB ID', 'kab': 'Personal account', 'chiq': 'Sign out'},
+}
+WIDJS = r"""(function(){
+var W=document.querySelector('.widw');if(!W)return;
+var API='https://api.thehisobchi.uz',K='widB',M='widMen',S={};try{S=JSON.parse(W.getAttribute('data-s'))}catch(e){}
+var A=W.querySelector('a.wid'),KAB=A.getAttribute('href'),B=null,P=null,RANG=['#1F4E43','#8A5A2E','#3F6476','#7A4E6B','#4E6B2E','#696A30'];
+function ol(k){try{return localStorage.getItem(k)||''}catch(e){return ''}}
+function qoy(k,v){try{if(v)localStorage.setItem(k,v);else localStorage.removeItem(k)}catch(e){}}
+function men(){try{return JSON.parse(ol(M)||'null')}catch(e){return null}}
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function rasm(p,o){var d=el('span','wid-r',String(p.harf||'W'));d.style.width=d.style.height=o+'px';d.style.fontSize=Math.round(o*.44)+'px';var n=0,k=p.email||p.ism||'';for(var i=0;i<k.length;i++)n+=k.charCodeAt(i);d.style.background=RANG[n%RANG.length];
+ if(p.rasm){var im=new Image();im.alt='';im.referrerPolicy='no-referrer';im.onload=function(){d.textContent='';d.style.background='transparent';d.appendChild(im)};im.src=String(p.rasm).replace(/=s\d+-c$/,'=s'+(o*2)+'-c')}return d}
+function yop(){if(P){P.remove();P=null}if(B)B.setAttribute('aria-expanded','false')}
+function chiq(){var b=ol(K);qoy(K,'');qoy(M,'');chiz();if(b)fetch(API+'/hisob/sayt/chiqish',{method:'POST',headers:{authorization:'Bearer '+b}}).catch(function(){})}
+function och(p){P=el('div','wid-m');P.setAttribute('role','dialog');P.setAttribute('aria-label','WEFB ID');P.appendChild(rasm(p,64));P.appendChild(el('b','',p.ism||''));if(p.email&&p.email!==p.ism)P.appendChild(el('span','wid-e',p.email));
+ var a=el('a','',S.kab||'WEFB ID');a.href=KAB;P.appendChild(a);var c=el('button','',S.chiq||'×');c.type='button';c.onclick=chiq;P.appendChild(c);W.appendChild(P);B.setAttribute('aria-expanded','true')}
+function chiz(){yop();if(B){B.remove();B=null}var p=ol(K)?men():null;if(!p){A.hidden=false;return}A.hidden=true;
+ B=el('button','wid-a');B.type='button';B.setAttribute('aria-haspopup','dialog');B.setAttribute('aria-expanded','false');B.setAttribute('aria-label','WEFB ID: '+(p.ism||''));
+ B.title=['WEFB ID',p.ism,p.email].filter(function(x,i,l){return x&&l.indexOf(x)===i}).join('\n');B.appendChild(rasm(p,32));W.appendChild(B);
+ B.onclick=function(e){e.stopPropagation();if(P)yop();else och(p)}}
+function yangila(m){var b=ol(K);if(!b)return;var p=men();if(!m&&p&&Date.now()-(p.t||0)<120000)return;
+ fetch(API+'/hisob/sayt/men',{headers:{authorization:'Bearer '+b}}).then(function(r){if(r.status===401){if(ol(K)===b){qoy(K,'');qoy(M,'');chiz()}return null}return r.json()}).then(function(j){if(j&&j.profil&&ol(K)===b){j.profil.t=Date.now();qoy(M,JSON.stringify(j.profil));if(!P)chiz()}}).catch(function(){})}
+document.addEventListener('click',function(e){if(P&&!W.contains(e.target))yop()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&P){yop();if(B)B.focus()}});
+window.addEventListener('storage',function(e){if(e.key===K||e.key===M)chiz()});
+function ulash(){var h=/^#wid=([0-9a-f]{20,80})$/.exec(location.hash);
+if(h){try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}
+ fetch(API+'/hisob/sayt/almash',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({kod:h[1]})}).then(function(r){return r.json()}).then(function(j){if(j&&j.belgi&&j.profil){var e=ol(K);qoy(K,j.belgi);j.profil.t=Date.now();qoy(M,JSON.stringify(j.profil));chiz();if(e&&e!==j.belgi)fetch(API+'/hisob/sayt/chiqish',{method:'POST',headers:{authorization:'Bearer '+e}}).catch(function(){})}}).catch(function(){})}}
+window.addEventListener('hashchange',ulash);ulash();chiz();yangila(false);
+})();"""
+
 def page(code, kind='home'):
     t = dict(L[code]); t.update(X[code]); e = html.escape
     if code == 'uz':
@@ -653,7 +691,7 @@ def page(code, kind='home'):
 <div class="tick" id="tick" aria-label="{e(t["fm"])}"><div class="tick-track" id="tick-track"><span class="ti">{e(t["loading"])}</span></div></div>
 <header class="hdr"><div class="wrap">
 <a class="logo" href="{t["path"]}" aria-label="{e(t["home"])}"><img src="/assets/wefb-logo.png" alt="WEFB" width="480" height="123"></a>
-<nav class="nav">{nav}<span class="lang">{langs}</span><a class="wid" href="https://thehisobchi.uz/kabinet.html?qayt=wefb.uz" aria-label="{ {"uz":"Shaxsiy kabinet — WEFB ID","ru":"Личный кабинет — WEFB ID","en":"Personal account — WEFB ID"}[code] }"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.6"/><path d="M4.8 19.5c1.3-3.4 4-5.2 7.2-5.2s5.9 1.8 7.2 5.2"/></svg><span>WEFB ID</span></a><button class="burger" id="burger" type="button" aria-label="{ {"uz":"Menyu","ru":"Меню","en":"Menu"}[code] }" aria-expanded="false" aria-controls="mnav"><i></i><i></i><i></i></button></nav>
+<nav class="nav">{nav}<span class="lang">{langs}</span><span class="widw" data-s="{ html.escape(json.dumps(WID_YOZ[code], ensure_ascii=False)) }"><a class="wid" title="{ WID_YOZ[code]["ar"] }" href="https://thehisobchi.uz/kabinet.html?qayt=wefb.uz" aria-label="{ WID_YOZ[code]["ar"] }"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.6"/><path d="M4.8 19.5c1.3-3.4 4-5.2 7.2-5.2s5.9 1.8 7.2 5.2"/></svg><span>WEFB ID</span></a></span><button class="burger" id="burger" type="button" aria-label="{ {"uz":"Menyu","ru":"Меню","en":"Menu"}[code] }" aria-expanded="false" aria-controls="mnav"><i></i><i></i><i></i></button></nav>
 </div>
 <div class="mnav" id="mnav" hidden><div class="wrap">{nav}</div></div>
 </header>
@@ -665,6 +703,7 @@ def page(code, kind='home'):
 </div></footer>
 <script>window.__T={TJ};</script>
 <script>{JS}</script>
+<script>{WIDJS}</script>
 </body>
 </html>
 '''
@@ -685,3 +724,16 @@ for code, t in L.items():
 (base / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{u}</loc></url>\n' for u in urls) + '</urlset>\n', encoding='utf-8')
 (base / 'robots.txt').write_text('User-agent: *\nAllow: /\nDisallow: /data/probe/\n\nSitemap: https://wefb.uz/sitemap.xml\n', encoding='utf-8')
 print('sitemap', len(urls))
+
+# Nazorat (02.01.2027, Bratan: «hammaga örgat»): har bir sahifada WEFB ID tugmasi va kirgan odam uçun dumaloq avatar bölishi şart.
+# Bittasi tuşib qolsa — sayt qurilmaydi (GitHub xat yuboradi), kamçilik jonli saytga çiqmaydi.
+_xato = []
+for code, t in L.items():
+    d = base if t['path'] == '/' else base / t['path'].strip('/')
+    for f in (d / 'index.html', d / 'moliya' / 'index.html'):
+        h = f.read_text(encoding='utf-8')
+        if h.count('class="widw"') != 1 or 'class="wid" title="' not in h: _xato.append(f'{f}: WEFB ID tugmasi yöq yoki sichqonça yozuvi yöq')
+        if "'/hisob/sayt/men'" not in h or "B.title=" not in h or "'/hisob/sayt/almash'" not in h: _xato.append(f'{f}: kirgan odamning avatari (WEFB ID) skripti yöq')
+if _xato:
+    print('\n'.join('XATO: ' + x for x in _xato)); raise SystemExit(1)
+print('WEFB ID nazorati: hammasi joyida')
